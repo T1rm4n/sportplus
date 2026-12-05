@@ -72,7 +72,7 @@
       ],
       "round": "22",
       "season": "2026",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "drivers": {
       "items": [
@@ -279,14 +279,14 @@
       ],
       "round": "22",
       "season": "2026",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     }
   },
-  "last_attempt": "2026-12-05T02:26:08+00:00",
+  "last_attempt": "2026-12-05T13:19:05+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "bl": {
       "matches": [
@@ -381,7 +381,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "ch": {
       "matches": [
@@ -399,41 +399,41 @@
           "away": "Millwall",
           "away_score": "0",
           "home": "Watford",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880114",
           "start": "2026-12-05T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "HT"
         },
         {
           "away": "Derby County",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Middlesbrough",
           "home_score": "0",
           "id": "401880119",
           "start": "2026-12-05T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "45'+3'"
         },
         {
           "away": "Swansea City",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Bristol City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880123",
           "start": "2026-12-05T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "HT"
         },
         {
           "away": "Blackburn Rovers",
           "away_score": "0",
           "home": "Bolton Wanderers",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401880124",
           "start": "2026-12-05T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "45'+3'"
         },
         {
           "away": "Southampton",
@@ -506,7 +506,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "ll": {
       "matches": [
@@ -527,8 +527,8 @@
           "home_score": "0",
           "id": "401882780",
           "start": "2026-12-05T13:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "19'"
         },
         {
           "away": "Levante",
@@ -601,29 +601,29 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "nba": {
       "matches": [
         {
           "away": "Philadelphia 76ers",
-          "away_score": "92",
+          "away_score": "98",
           "home": "Atlanta Hawks",
-          "home_score": "97",
+          "home_score": "107",
           "id": "401909450",
           "start": "2026-12-05T00:00Z",
-          "state": "in",
-          "status": "2:49 - 4th"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "San Antonio Spurs",
-          "away_score": "0",
+          "away_score": "129",
           "home": "Dallas Mavericks",
-          "home_score": "0",
+          "home_score": "122",
           "id": "401909451",
           "start": "2026-12-05T02:30Z",
-          "state": "pre",
-          "status": "12/4 - 9:30 PM EST"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Boston Celtics",
@@ -716,7 +716,7 @@
           "status": "12/6 - 9:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "pl": {
       "matches": [
@@ -724,11 +724,11 @@
           "away": "Liverpool",
           "away_score": "0",
           "home": "Chelsea",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879213",
           "start": "2026-12-05T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "45'+4'"
         },
         {
           "away": "Coventry City",
@@ -821,7 +821,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "sa": {
       "matches": [
@@ -906,7 +906,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     }
   },
   "schema": 1,
@@ -1128,7 +1128,7 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "bl": {
       "groups": [
@@ -1373,7 +1373,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "ch": {
       "groups": [
@@ -1696,7 +1696,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "ll": {
       "groups": [
@@ -1967,25 +1967,25 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "nba": {
       "groups": [
         {
           "items": [
             {
-              "diff": 48,
+              "diff": 39,
               "gb": 0,
               "id": "20",
-              "l": 5,
+              "l": 6,
               "name": "Philadelphia 76ers",
-              "pct": 0.7826,
+              "pct": 0.75,
               "rank": 1,
               "w": 18
             },
             {
               "diff": 30,
-              "gb": 3,
+              "gb": 2.5,
               "id": "14",
               "l": 7,
               "name": "Miami Heat",
@@ -1995,7 +1995,7 @@
             },
             {
               "diff": 124,
-              "gb": 3,
+              "gb": 2.5,
               "id": "8",
               "l": 7,
               "name": "Detroit Pistons",
@@ -2004,28 +2004,28 @@
               "w": 14
             },
             {
-              "diff": 178,
-              "gb": 3.5,
-              "id": "2",
+              "diff": 74,
+              "gb": 3,
+              "id": "1",
               "l": 8,
-              "name": "Boston Celtics",
+              "name": "Atlanta Hawks",
               "pct": 0.6364,
               "rank": 4,
               "w": 14
             },
             {
-              "diff": 65,
-              "gb": 4,
-              "id": "1",
+              "diff": 178,
+              "gb": 3,
+              "id": "2",
               "l": 8,
-              "name": "Atlanta Hawks",
-              "pct": 0.619,
+              "name": "Boston Celtics",
+              "pct": 0.6364,
               "rank": 5,
-              "w": 13
+              "w": 14
             },
             {
               "diff": 72,
-              "gb": 5.5,
+              "gb": 5,
               "id": "18",
               "l": 10,
               "name": "New York Knicks",
@@ -2035,7 +2035,7 @@
             },
             {
               "diff": -44,
-              "gb": 6.5,
+              "gb": 6,
               "id": "19",
               "l": 10,
               "name": "Orlando Magic",
@@ -2045,7 +2045,7 @@
             },
             {
               "diff": -3,
-              "gb": 7.5,
+              "gb": 7,
               "id": "5",
               "l": 12,
               "name": "Cleveland Cavaliers",
@@ -2055,7 +2055,7 @@
             },
             {
               "diff": 19,
-              "gb": 9,
+              "gb": 8.5,
               "id": "28",
               "l": 13,
               "name": "Toronto Raptors",
@@ -2065,7 +2065,7 @@
             },
             {
               "diff": -116,
-              "gb": 9,
+              "gb": 8.5,
               "id": "4",
               "l": 13,
               "name": "Chicago Bulls",
@@ -2075,7 +2075,7 @@
             },
             {
               "diff": -60,
-              "gb": 9.5,
+              "gb": 9,
               "id": "11",
               "l": 14,
               "name": "Indiana Pacers",
@@ -2085,7 +2085,7 @@
             },
             {
               "diff": -147,
-              "gb": 10.5,
+              "gb": 10,
               "id": "27",
               "l": 15,
               "name": "Washington Wizards",
@@ -2095,7 +2095,7 @@
             },
             {
               "diff": -160,
-              "gb": 11,
+              "gb": 10.5,
               "id": "17",
               "l": 15,
               "name": "Brooklyn Nets",
@@ -2105,7 +2105,7 @@
             },
             {
               "diff": -162,
-              "gb": 11.5,
+              "gb": 11,
               "id": "30",
               "l": 15,
               "name": "Charlotte Hornets",
@@ -2115,7 +2115,7 @@
             },
             {
               "diff": -201,
-              "gb": 13,
+              "gb": 12.5,
               "id": "15",
               "l": 18,
               "name": "Milwaukee Bucks",
@@ -2129,18 +2129,18 @@
         {
           "items": [
             {
-              "diff": 242,
+              "diff": 249,
               "gb": 0,
               "id": "24",
               "l": 5,
               "name": "San Antonio Spurs",
-              "pct": 0.7826,
+              "pct": 0.7917,
               "rank": 1,
-              "w": 18
+              "w": 19
             },
             {
               "diff": 202,
-              "gb": 0.5,
+              "gb": 1,
               "id": "10",
               "l": 5,
               "name": "Houston Rockets",
@@ -2150,7 +2150,7 @@
             },
             {
               "diff": 126,
-              "gb": 0.5,
+              "gb": 1,
               "id": "13",
               "l": 5,
               "name": "Los Angeles Lakers",
@@ -2160,7 +2160,7 @@
             },
             {
               "diff": 222,
-              "gb": 1,
+              "gb": 1.5,
               "id": "16",
               "l": 6,
               "name": "Minnesota Timberwolves",
@@ -2170,7 +2170,7 @@
             },
             {
               "diff": 140,
-              "gb": 2.5,
+              "gb": 3,
               "id": "22",
               "l": 7,
               "name": "Portland Trail Blazers",
@@ -2180,7 +2180,7 @@
             },
             {
               "diff": 161,
-              "gb": 3,
+              "gb": 3.5,
               "id": "29",
               "l": 8,
               "name": "Memphis Grizzlies",
@@ -2189,28 +2189,28 @@
               "w": 15
             },
             {
-              "diff": -10,
-              "gb": 5,
-              "id": "6",
-              "l": 9,
-              "name": "Dallas Mavericks",
-              "pct": 0.5714,
-              "rank": 7,
-              "w": 12
-            },
-            {
               "diff": -21,
-              "gb": 5.5,
+              "gb": 6,
               "id": "7",
               "l": 9,
               "name": "Denver Nuggets",
               "pct": 0.55,
-              "rank": 8,
+              "rank": 7,
               "w": 11
             },
             {
-              "diff": -19,
+              "diff": -17,
               "gb": 6,
+              "id": "6",
+              "l": 10,
+              "name": "Dallas Mavericks",
+              "pct": 0.5455,
+              "rank": 8,
+              "w": 12
+            },
+            {
+              "diff": -19,
+              "gb": 6.5,
               "id": "9",
               "l": 10,
               "name": "Golden State Warriors",
@@ -2220,7 +2220,7 @@
             },
             {
               "diff": 42,
-              "gb": 6.5,
+              "gb": 7,
               "id": "25",
               "l": 11,
               "name": "Oklahoma City Thunder",
@@ -2230,7 +2230,7 @@
             },
             {
               "diff": -27,
-              "gb": 7,
+              "gb": 7.5,
               "id": "21",
               "l": 11,
               "name": "Phoenix Suns",
@@ -2240,7 +2240,7 @@
             },
             {
               "diff": -152,
-              "gb": 11,
+              "gb": 11.5,
               "id": "3",
               "l": 16,
               "name": "New Orleans Pelicans",
@@ -2250,7 +2250,7 @@
             },
             {
               "diff": -122,
-              "gb": 12,
+              "gb": 12.5,
               "id": "12",
               "l": 16,
               "name": "LA Clippers",
@@ -2260,7 +2260,7 @@
             },
             {
               "diff": -154,
-              "gb": 13,
+              "gb": 13.5,
               "id": "26",
               "l": 18,
               "name": "Utah Jazz",
@@ -2270,7 +2270,7 @@
             },
             {
               "diff": -273,
-              "gb": 15,
+              "gb": 15.5,
               "id": "23",
               "l": 19,
               "name": "Sacramento Kings",
@@ -2283,7 +2283,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "pl": {
       "groups": [
@@ -2554,7 +2554,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     },
     "sa": {
       "groups": [
@@ -2825,8 +2825,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-05T02:26:08+00:00"
+      "updated_at": "2026-12-05T13:19:05+00:00"
     }
   },
-  "updated_at": "2026-12-05T02:26:08+00:00"
+  "updated_at": "2026-12-05T13:19:05+00:00"
 }
