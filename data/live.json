@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "drivers": {
       "items": [
@@ -279,27 +279,17 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     }
   },
-  "last_attempt": "2026-12-05T21:53:20+00:00",
+  "last_attempt": "2026-12-06T03:14:47+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "bl": {
       "matches": [
-        {
-          "away": "SC Paderborn 07",
-          "away_score": "0",
-          "home": "Bayern Munich",
-          "home_score": "1",
-          "id": "401884718",
-          "start": "2026-12-04T19:30Z",
-          "state": "post",
-          "status": "FT"
-        },
         {
           "away": "Hamburg SV",
           "away_score": "2",
@@ -381,20 +371,10 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "ch": {
       "matches": [
-        {
-          "away": "West Ham United",
-          "away_score": "1",
-          "home": "Sheffield United",
-          "home_score": "1",
-          "id": "401880116",
-          "start": "2026-12-04T20:00Z",
-          "state": "post",
-          "status": "FT"
-        },
         {
           "away": "Millwall",
           "away_score": "2",
@@ -506,20 +486,10 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "ll": {
       "matches": [
-        {
-          "away": "Espanyol",
-          "away_score": "2",
-          "home": "Alavés",
-          "home_score": "2",
-          "id": "401882786",
-          "start": "2026-12-04T20:00Z",
-          "state": "post",
-          "status": "FT"
-        },
         {
           "away": "Deportivo",
           "away_score": "2",
@@ -552,13 +522,13 @@
         },
         {
           "away": "Celta Vigo",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Barcelona",
           "home_score": "4",
           "id": "401882783",
           "start": "2026-12-05T20:00Z",
-          "state": "in",
-          "status": "87'"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Elche",
@@ -599,51 +569,41 @@
           "start": "2026-12-06T20:00Z",
           "state": "pre",
           "status": "Scheduled"
+        },
+        {
+          "away": "Málaga",
+          "away_score": "0",
+          "home": "Sevilla",
+          "home_score": "0",
+          "id": "401882778",
+          "start": "2026-12-07T20:00Z",
+          "state": "pre",
+          "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "nba": {
       "matches": [
         {
-          "away": "Philadelphia 76ers",
-          "away_score": "98",
-          "home": "Atlanta Hawks",
-          "home_score": "107",
-          "id": "401909450",
-          "start": "2026-12-05T00:00Z",
-          "state": "post",
-          "status": "Final"
-        },
-        {
-          "away": "San Antonio Spurs",
-          "away_score": "129",
-          "home": "Dallas Mavericks",
-          "home_score": "122",
-          "id": "401909451",
-          "start": "2026-12-05T02:30Z",
-          "state": "post",
-          "status": "Final"
-        },
-        {
           "away": "Boston Celtics",
-          "away_score": "0",
+          "away_score": "117",
           "home": "Detroit Pistons",
-          "home_score": "0",
+          "home_score": "103",
           "id": "401909452",
           "start": "2026-12-06T00:30Z",
-          "state": "pre",
-          "status": "12/5 - 7:30 PM EST"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Memphis Grizzlies",
-          "away_score": "0",
+          "away_score": "4",
           "home": "Portland Trail Blazers",
-          "home_score": "0",
+          "home_score": "5",
           "id": "401909453",
           "start": "2026-12-06T03:00Z",
-          "state": "pre",
-          "status": "12/5 - 10:00 PM EST"
+          "state": "in",
+          "status": "10:32 - 1st"
         },
         {
           "away": "Phoenix Suns",
@@ -714,9 +674,49 @@
           "start": "2026-12-07T02:00Z",
           "state": "pre",
           "status": "12/6 - 9:00 PM EST"
+        },
+        {
+          "away": "Miami Heat",
+          "away_score": "0",
+          "home": "Indiana Pacers",
+          "home_score": "0",
+          "id": "401937103",
+          "start": "2026-12-08T00:00Z",
+          "state": "pre",
+          "status": "12/7 - 7:00 PM EST"
+        },
+        {
+          "away": "Charlotte Hornets",
+          "away_score": "0",
+          "home": "Toronto Raptors",
+          "home_score": "0",
+          "id": "401937104",
+          "start": "2026-12-08T00:30Z",
+          "state": "pre",
+          "status": "12/7 - 7:30 PM EST"
+        },
+        {
+          "away": "Brooklyn Nets",
+          "away_score": "0",
+          "home": "Chicago Bulls",
+          "home_score": "0",
+          "id": "401937105",
+          "start": "2026-12-08T01:00Z",
+          "state": "pre",
+          "status": "12/7 - 8:00 PM EST"
+        },
+        {
+          "away": "Golden State Warriors",
+          "away_score": "0",
+          "home": "New Orleans Pelicans",
+          "home_score": "0",
+          "id": "401937106",
+          "start": "2026-12-08T01:00Z",
+          "state": "pre",
+          "status": "12/7 - 8:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "pl": {
       "matches": [
@@ -787,8 +787,8 @@
           "home_score": "1",
           "id": "401879214",
           "start": "2026-12-05T20:00Z",
-          "state": "in",
-          "status": "90'+5'"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Sunderland",
@@ -821,20 +821,10 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "sa": {
       "matches": [
-        {
-          "away": "AS Roma",
-          "away_score": "0",
-          "home": "Bologna",
-          "home_score": "1",
-          "id": "401874984",
-          "start": "2026-12-04T19:45Z",
-          "state": "post",
-          "status": "FT"
-        },
         {
           "away": "Como",
           "away_score": "0",
@@ -904,9 +894,29 @@
           "start": "2026-12-06T19:45Z",
           "state": "pre",
           "status": "Scheduled"
+        },
+        {
+          "away": "Sassuolo",
+          "away_score": "0",
+          "home": "Venezia",
+          "home_score": "0",
+          "id": "401875011",
+          "start": "2026-12-07T17:30Z",
+          "state": "pre",
+          "status": "Scheduled"
+        },
+        {
+          "away": "Cagliari",
+          "away_score": "0",
+          "home": "Fiorentina",
+          "home_score": "0",
+          "id": "401875107",
+          "start": "2026-12-07T19:45Z",
+          "state": "pre",
+          "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     }
   },
   "schema": 1,
@@ -1128,7 +1138,7 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "bl": {
       "groups": [
@@ -1373,7 +1383,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "ch": {
       "groups": [
@@ -1696,7 +1706,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "ll": {
       "groups": [
@@ -1704,16 +1714,16 @@
           "items": [
             {
               "d": 0,
-              "ga": 17,
-              "gd": 41,
-              "gf": 58,
+              "ga": 18,
+              "gd": 44,
+              "gf": 62,
               "id": "83",
               "l": 1,
               "name": "Barcelona",
-              "p": 15,
-              "pts": 42,
+              "p": 16,
+              "pts": 45,
               "rank": 1,
-              "w": 14
+              "w": 15
             },
             {
               "d": 0,
@@ -1886,13 +1896,13 @@
             },
             {
               "d": 7,
-              "ga": 14,
-              "gd": -2,
-              "gf": 12,
+              "ga": 18,
+              "gd": -5,
+              "gf": 13,
               "id": "85",
-              "l": 5,
+              "l": 6,
               "name": "Celta Vigo",
-              "p": 14,
+              "p": 15,
               "pts": 13,
               "rank": 15,
               "w": 2
@@ -1967,7 +1977,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "nba": {
       "groups": [
@@ -1994,14 +2004,14 @@
               "w": 14
             },
             {
-              "diff": 124,
+              "diff": 192,
               "gb": 2.5,
-              "id": "8",
-              "l": 7,
-              "name": "Detroit Pistons",
-              "pct": 0.6667,
+              "id": "2",
+              "l": 8,
+              "name": "Boston Celtics",
+              "pct": 0.6522,
               "rank": 3,
-              "w": 14
+              "w": 15
             },
             {
               "diff": 74,
@@ -2014,11 +2024,11 @@
               "w": 14
             },
             {
-              "diff": 178,
+              "diff": 110,
               "gb": 3,
-              "id": "2",
+              "id": "8",
               "l": 8,
-              "name": "Boston Celtics",
+              "name": "Detroit Pistons",
               "pct": 0.6364,
               "rank": 5,
               "w": 14
@@ -2283,7 +2293,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "pl": {
       "groups": [
@@ -2303,15 +2313,15 @@
               "w": 9
             },
             {
-              "d": 2,
-              "ga": 16,
+              "d": 3,
+              "ga": 17,
               "gd": 10,
-              "gf": 26,
+              "gf": 27,
               "id": "382",
               "l": 3,
               "name": "Manchester City",
-              "p": 13,
-              "pts": 26,
+              "p": 14,
+              "pts": 27,
               "rank": 2,
               "w": 8
             },
@@ -2355,6 +2365,19 @@
               "w": 6
             },
             {
+              "d": 7,
+              "ga": 13,
+              "gd": 13,
+              "gf": 26,
+              "id": "337",
+              "l": 2,
+              "name": "Brentford",
+              "p": 14,
+              "pts": 22,
+              "rank": 6,
+              "w": 5
+            },
+            {
               "d": 1,
               "ga": 24,
               "gd": 3,
@@ -2364,7 +2387,7 @@
               "name": "Chelsea",
               "p": 14,
               "pts": 22,
-              "rank": 6,
+              "rank": 7,
               "w": 7
             },
             {
@@ -2377,21 +2400,8 @@
               "name": "AFC Bournemouth",
               "p": 14,
               "pts": 22,
-              "rank": 7,
-              "w": 6
-            },
-            {
-              "d": 6,
-              "ga": 12,
-              "gd": 13,
-              "gf": 25,
-              "id": "337",
-              "l": 2,
-              "name": "Brentford",
-              "p": 13,
-              "pts": 21,
               "rank": 8,
-              "w": 5
+              "w": 6
             },
             {
               "d": 6,
@@ -2554,7 +2564,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     },
     "sa": {
       "groups": [
@@ -2825,8 +2835,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-05T21:53:20+00:00"
+      "updated_at": "2026-12-06T03:14:47+00:00"
     }
   },
-  "updated_at": "2026-12-05T21:53:20+00:00"
+  "updated_at": "2026-12-06T03:14:47+00:00"
 }
