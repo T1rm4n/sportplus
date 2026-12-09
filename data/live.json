@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "drivers": {
       "items": [
@@ -279,18 +279,18 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     }
   },
-  "last_attempt": "2026-12-08T18:23:09+00:00",
+  "last_attempt": "2026-12-09T04:46:43+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "ch": {
       "matches": [
@@ -298,81 +298,81 @@
           "away": "Charlton Athletic",
           "away_score": "0",
           "home": "Wrexham",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401880105",
           "start": "2026-12-08T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Cardiff City",
-          "away_score": "0",
+          "away_score": "1",
           "home": "West Bromwich Albion",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880107",
           "start": "2026-12-08T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Bolton Wanderers",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Swansea City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880108",
           "start": "2026-12-08T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Wolverhampton Wanderers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Queens Park Rangers",
           "home_score": "0",
           "id": "401880109",
           "start": "2026-12-08T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Sheffield United",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Millwall",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401880110",
           "start": "2026-12-08T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Norwich City",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Blackburn Rovers",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401880111",
           "start": "2026-12-08T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Middlesbrough",
-          "away_score": "0",
+          "away_score": "2",
           "home": "West Ham United",
           "home_score": "0",
           "id": "401880106",
           "start": "2026-12-08T20:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Watford",
-          "away_score": "0",
+          "away_score": "3",
           "home": "Birmingham City",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401880112",
           "start": "2026-12-08T20:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Portsmouth",
@@ -415,20 +415,10 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "ll": {
       "matches": [
-        {
-          "away": "Málaga",
-          "away_score": "1",
-          "home": "Sevilla",
-          "home_score": "6",
-          "id": "401882778",
-          "start": "2026-12-07T20:00Z",
-          "state": "post",
-          "status": "FT"
-        },
         {
           "away": "Athletic Club",
           "away_score": "0",
@@ -440,101 +430,170 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "nba": {
       "matches": [
         {
-          "away": "Miami Heat",
-          "away_score": "110",
-          "home": "Indiana Pacers",
-          "home_score": "138",
-          "id": "401937103",
-          "start": "2026-12-08T00:00Z",
-          "state": "post",
-          "status": "Final"
-        },
-        {
-          "away": "Charlotte Hornets",
-          "away_score": "111",
-          "home": "Toronto Raptors",
-          "home_score": "117",
-          "id": "401937104",
-          "start": "2026-12-08T00:30Z",
-          "state": "post",
-          "status": "Final"
-        },
-        {
-          "away": "Brooklyn Nets",
-          "away_score": "118",
-          "home": "Chicago Bulls",
-          "home_score": "91",
-          "id": "401937105",
-          "start": "2026-12-08T01:00Z",
-          "state": "post",
-          "status": "Final"
-        },
-        {
-          "away": "Golden State Warriors",
-          "away_score": "120",
-          "home": "New Orleans Pelicans",
-          "home_score": "119",
-          "id": "401937106",
-          "start": "2026-12-08T01:00Z",
-          "state": "post",
-          "status": "Final"
-        },
-        {
           "away": "Boston Celtics",
-          "away_score": "0",
+          "away_score": "111",
           "home": "Atlanta Hawks",
-          "home_score": "0",
+          "home_score": "97",
           "id": "401937079",
           "start": "2026-12-09T00:00Z",
-          "state": "pre",
-          "status": "12/8 - 7:00 PM EST"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "San Antonio Spurs",
-          "away_score": "0",
+          "away_score": "86",
           "home": "Memphis Grizzlies",
-          "home_score": "0",
+          "home_score": "70",
           "id": "401937080",
           "start": "2026-12-09T02:30Z",
+          "state": "in",
+          "status": "21.8 - 3rd"
+        },
+        {
+          "away": "New York Knicks",
+          "away_score": "0",
+          "home": "Charlotte Hornets",
+          "home_score": "0",
+          "id": "401937107",
+          "start": "2026-12-11T00:00Z",
           "state": "pre",
-          "status": "12/8 - 9:30 PM EST"
+          "status": "12/10 - 7:00 PM EST"
+        },
+        {
+          "away": "Chicago Bulls",
+          "away_score": "0",
+          "home": "Orlando Magic",
+          "home_score": "0",
+          "id": "401937108",
+          "start": "2026-12-11T00:00Z",
+          "state": "pre",
+          "status": "12/10 - 7:00 PM EST"
+        },
+        {
+          "away": "Indiana Pacers",
+          "away_score": "0",
+          "home": "Washington Wizards",
+          "home_score": "0",
+          "id": "401937109",
+          "start": "2026-12-11T00:00Z",
+          "state": "pre",
+          "status": "12/10 - 7:00 PM EST"
+        },
+        {
+          "away": "Detroit Pistons",
+          "away_score": "0",
+          "home": "Philadelphia 76ers",
+          "home_score": "0",
+          "id": "401938680",
+          "start": "2026-12-11T00:00Z",
+          "state": "pre",
+          "status": "12/10 - 7:00 PM EST"
+        },
+        {
+          "away": "New Orleans Pelicans",
+          "away_score": "0",
+          "home": "Brooklyn Nets",
+          "home_score": "0",
+          "id": "401937110",
+          "start": "2026-12-11T00:30Z",
+          "state": "pre",
+          "status": "12/10 - 7:30 PM EST"
+        },
+        {
+          "away": "Cleveland Cavaliers",
+          "away_score": "0",
+          "home": "Miami Heat",
+          "home_score": "0",
+          "id": "401937111",
+          "start": "2026-12-11T00:30Z",
+          "state": "pre",
+          "status": "12/10 - 7:30 PM EST"
+        },
+        {
+          "away": "Toronto Raptors",
+          "away_score": "0",
+          "home": "Milwaukee Bucks",
+          "home_score": "0",
+          "id": "401937112",
+          "start": "2026-12-11T01:00Z",
+          "state": "pre",
+          "status": "12/10 - 8:00 PM EST"
+        },
+        {
+          "away": "Portland Trail Blazers",
+          "away_score": "0",
+          "home": "Dallas Mavericks",
+          "home_score": "0",
+          "id": "401938765",
+          "start": "2026-12-11T01:00Z",
+          "state": "pre",
+          "status": "12/10 - 8:00 PM EST"
+        },
+        {
+          "away": "Oklahoma City Thunder",
+          "away_score": "0",
+          "home": "Phoenix Suns",
+          "home_score": "0",
+          "id": "401937113",
+          "start": "2026-12-11T02:00Z",
+          "state": "pre",
+          "status": "12/10 - 9:00 PM EST"
+        },
+        {
+          "away": "Denver Nuggets",
+          "away_score": "0",
+          "home": "Golden State Warriors",
+          "home_score": "0",
+          "id": "401937114",
+          "start": "2026-12-11T03:00Z",
+          "state": "pre",
+          "status": "12/10 - 10:00 PM EST"
+        },
+        {
+          "away": "Utah Jazz",
+          "away_score": "0",
+          "home": "Los Angeles Lakers",
+          "home_score": "0",
+          "id": "401937115",
+          "start": "2026-12-11T03:00Z",
+          "state": "pre",
+          "status": "12/10 - 10:00 PM EST"
+        },
+        {
+          "away": "Minnesota Timberwolves",
+          "away_score": "0",
+          "home": "Sacramento Kings",
+          "home_score": "0",
+          "id": "401937116",
+          "start": "2026-12-11T03:00Z",
+          "state": "pre",
+          "status": "12/10 - 10:00 PM EST"
+        },
+        {
+          "away": "Houston Rockets",
+          "away_score": "0",
+          "home": "LA Clippers",
+          "home_score": "0",
+          "id": "401937117",
+          "start": "2026-12-11T03:30Z",
+          "state": "pre",
+          "status": "12/10 - 10:30 PM EST"
         }
       ],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "pl": {
       "matches": [],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "sa": {
-      "matches": [
-        {
-          "away": "Sassuolo",
-          "away_score": "1",
-          "home": "Venezia",
-          "home_score": "2",
-          "id": "401875011",
-          "start": "2026-12-07T17:30Z",
-          "state": "post",
-          "status": "FT"
-        },
-        {
-          "away": "Cagliari",
-          "away_score": "1",
-          "home": "Fiorentina",
-          "home_score": "3",
-          "id": "401875107",
-          "start": "2026-12-07T19:45Z",
-          "state": "post",
-          "status": "FT"
-        }
-      ],
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "matches": [],
+      "updated_at": "2026-12-09T04:46:43+00:00"
     }
   },
   "schema": 1,
@@ -756,7 +815,7 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "bl": {
       "groups": [
@@ -1001,7 +1060,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "ch": {
       "groups": [
@@ -1010,27 +1069,40 @@
             {
               "d": 5,
               "ga": 20,
-              "gd": 15,
-              "gf": 35,
+              "gd": 16,
+              "gf": 36,
               "id": "380",
               "l": 3,
               "name": "Wolverhampton Wanderers",
-              "p": 19,
-              "pts": 38,
+              "p": 20,
+              "pts": 41,
               "rank": 1,
+              "w": 12
+            },
+            {
+              "d": 6,
+              "ga": 23,
+              "gd": 14,
+              "gf": 37,
+              "id": "369",
+              "l": 3,
+              "name": "Middlesbrough",
+              "p": 20,
+              "pts": 39,
+              "rank": 2,
               "w": 11
             },
             {
-              "d": 5,
-              "ga": 18,
+              "d": 6,
+              "ga": 19,
               "gd": 13,
-              "gf": 31,
+              "gf": 32,
               "id": "383",
               "l": 3,
               "name": "West Bromwich Albion",
-              "p": 19,
-              "pts": 38,
-              "rank": 2,
+              "p": 20,
+              "pts": 39,
+              "rank": 3,
               "w": 11
             },
             {
@@ -1043,47 +1115,34 @@
               "name": "Stoke City",
               "p": 19,
               "pts": 38,
-              "rank": 3,
+              "rank": 4,
               "w": 12
             },
             {
               "d": 6,
-              "ga": 23,
-              "gd": 12,
-              "gf": 35,
-              "id": "369",
-              "l": 3,
-              "name": "Middlesbrough",
-              "p": 19,
-              "pts": 36,
-              "rank": 4,
-              "w": 10
-            },
-            {
-              "d": 3,
               "ga": 24,
-              "gd": 8,
-              "gf": 32,
-              "id": "318",
-              "l": 6,
-              "name": "Swansea City",
-              "p": 19,
-              "pts": 33,
-              "rank": 5,
-              "w": 10
-            },
-            {
-              "d": 5,
-              "ga": 21,
               "gd": 12,
-              "gf": 33,
+              "gf": 36,
               "id": "392",
               "l": 5,
               "name": "Birmingham City",
-              "p": 19,
-              "pts": 32,
-              "rank": 6,
+              "p": 20,
+              "pts": 33,
+              "rank": 5,
               "w": 9
+            },
+            {
+              "d": 3,
+              "ga": 26,
+              "gd": 7,
+              "gf": 33,
+              "id": "318",
+              "l": 7,
+              "name": "Swansea City",
+              "p": 20,
+              "pts": 33,
+              "rank": 6,
+              "w": 10
             },
             {
               "d": 5,
@@ -1100,81 +1159,94 @@
             },
             {
               "d": 8,
-              "ga": 21,
+              "ga": 24,
               "gd": 6,
-              "gf": 27,
-              "id": "334",
-              "l": 4,
-              "name": "Queens Park Rangers",
-              "p": 19,
+              "gf": 30,
+              "id": "398",
+              "l": 5,
+              "name": "Sheffield United",
+              "p": 20,
               "pts": 29,
               "rank": 8,
               "w": 7
             },
             {
-              "d": 7,
-              "ga": 26,
-              "gd": 14,
-              "gf": 40,
-              "id": "371",
+              "d": 8,
+              "ga": 22,
+              "gd": 5,
+              "gf": 27,
+              "id": "334",
               "l": 5,
-              "name": "West Ham United",
-              "p": 19,
-              "pts": 28,
+              "name": "Queens Park Rangers",
+              "p": 20,
+              "pts": 29,
               "rank": 9,
               "w": 7
             },
             {
-              "d": 7,
+              "d": 8,
               "ga": 22,
-              "gd": 6,
-              "gf": 28,
-              "id": "398",
+              "gd": 2,
+              "gf": 24,
+              "id": "352",
               "l": 5,
-              "name": "Sheffield United",
-              "p": 19,
-              "pts": 28,
+              "name": "Wrexham",
+              "p": 20,
+              "pts": 29,
               "rank": 10,
               "w": 7
             },
             {
-              "d": 4,
-              "ga": 28,
+              "d": 5,
+              "ga": 30,
               "gd": -1,
-              "gf": 27,
+              "gf": 29,
               "id": "365",
               "l": 7,
               "name": "Blackburn Rovers",
-              "p": 19,
-              "pts": 28,
+              "p": 20,
+              "pts": 29,
               "rank": 11,
               "w": 8
             },
             {
-              "d": 3,
+              "d": 7,
               "ga": 28,
+              "gd": 12,
+              "gf": 40,
+              "id": "371",
+              "l": 6,
+              "name": "West Ham United",
+              "p": 20,
+              "pts": 28,
+              "rank": 12,
+              "w": 7
+            },
+            {
+              "d": 4,
+              "ga": 30,
               "gd": 9,
-              "gf": 37,
+              "gf": 39,
               "id": "381",
               "l": 8,
               "name": "Norwich City",
-              "p": 19,
-              "pts": 27,
-              "rank": 12,
+              "p": 20,
+              "pts": 28,
+              "rank": 13,
               "w": 8
             },
             {
-              "d": 8,
-              "ga": 22,
-              "gd": 0,
-              "gf": 22,
-              "id": "352",
-              "l": 5,
-              "name": "Wrexham",
-              "p": 19,
-              "pts": 26,
-              "rank": 13,
-              "w": 6
+              "d": 3,
+              "ga": 37,
+              "gd": -6,
+              "gf": 31,
+              "id": "358",
+              "l": 9,
+              "name": "Bolton Wanderers",
+              "p": 20,
+              "pts": 27,
+              "rank": 14,
+              "w": 8
             },
             {
               "d": 5,
@@ -1186,58 +1258,45 @@
               "name": "Portsmouth",
               "p": 19,
               "pts": 26,
-              "rank": 14,
-              "w": 7
-            },
-            {
-              "d": 3,
-              "ga": 36,
-              "gd": -7,
-              "gf": 29,
-              "id": "358",
-              "l": 9,
-              "name": "Bolton Wanderers",
-              "p": 19,
-              "pts": 24,
               "rank": 15,
               "w": 7
             },
             {
               "d": 5,
-              "ga": 27,
-              "gd": -7,
+              "ga": 29,
+              "gd": -9,
               "gf": 20,
               "id": "372",
-              "l": 8,
+              "l": 9,
               "name": "Charlton Athletic",
-              "p": 19,
+              "p": 20,
               "pts": 23,
               "rank": 16,
               "w": 6
             },
             {
-              "d": 3,
-              "ga": 32,
+              "d": 4,
+              "ga": 34,
               "gd": -6,
-              "gf": 26,
+              "gf": 28,
               "id": "391",
               "l": 10,
               "name": "Millwall",
-              "p": 19,
-              "pts": 21,
+              "p": 20,
+              "pts": 22,
               "rank": 17,
               "w": 6
             },
             {
-              "d": 6,
-              "ga": 38,
+              "d": 7,
+              "ga": 39,
               "gd": -7,
-              "gf": 31,
+              "gf": 32,
               "id": "347",
               "l": 8,
               "name": "Cardiff City",
-              "p": 19,
-              "pts": 21,
+              "p": 20,
+              "pts": 22,
               "rank": 18,
               "w": 5
             },
@@ -1255,15 +1314,15 @@
               "w": 5
             },
             {
-              "d": 4,
-              "ga": 30,
+              "d": 5,
+              "ga": 33,
               "gd": -16,
-              "gf": 14,
+              "gf": 17,
               "id": "395",
               "l": 11,
               "name": "Watford",
-              "p": 19,
-              "pts": 16,
+              "p": 20,
+              "pts": 17,
               "rank": 20,
               "w": 4
             },
@@ -1324,7 +1383,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "ll": {
       "groups": [
@@ -1595,7 +1654,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "nba": {
       "groups": [
@@ -1612,14 +1671,14 @@
               "w": 18
             },
             {
-              "diff": 192,
-              "gb": 2.5,
+              "diff": 206,
+              "gb": 2,
               "id": "2",
               "l": 8,
               "name": "Boston Celtics",
-              "pct": 0.6522,
+              "pct": 0.6667,
               "rank": 2,
-              "w": 15
+              "w": 16
             },
             {
               "diff": 2,
@@ -1642,12 +1701,12 @@
               "w": 14
             },
             {
-              "diff": 74,
-              "gb": 3,
+              "diff": 60,
+              "gb": 3.5,
               "id": "1",
-              "l": 8,
+              "l": 9,
               "name": "Atlanta Hawks",
-              "pct": 0.6364,
+              "pct": 0.6087,
               "rank": 5,
               "w": 14
             },
@@ -1911,7 +1970,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "pl": {
       "groups": [
@@ -2182,7 +2241,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     },
     "sa": {
       "groups": [
@@ -2453,8 +2512,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-08T18:23:09+00:00"
+      "updated_at": "2026-12-09T04:46:43+00:00"
     }
   },
-  "updated_at": "2026-12-08T18:23:09+00:00"
+  "updated_at": "2026-12-09T04:46:43+00:00"
 }
