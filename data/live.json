@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "drivers": {
       "items": [
@@ -279,26 +279,26 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     }
   },
-  "last_attempt": "2026-12-16T05:56:11+00:00",
+  "last_attempt": "2026-12-16T17:13:17+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "ch": {
       "matches": [],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "ll": {
       "matches": [],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "nba": {
       "matches": [
@@ -314,13 +314,13 @@
         },
         {
           "away": "Denver Nuggets",
-          "away_score": "82",
+          "away_score": "120",
           "home": "Portland Trail Blazers",
-          "home_score": "64",
+          "home_score": "111",
           "id": "401910116",
           "start": "2026-12-16T04:00Z",
-          "state": "in",
-          "status": "3:25 - 3rd"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Washington Wizards",
@@ -483,15 +483,15 @@
           "status": "12/17 - 9:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "pl": {
       "matches": [],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "sa": {
       "matches": [],
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     }
   },
   "schema": 1,
@@ -713,7 +713,7 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "bl": {
       "groups": [
@@ -958,7 +958,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "ch": {
       "groups": [
@@ -1281,7 +1281,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "ll": {
       "groups": [
@@ -1552,7 +1552,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "nba": {
       "groups": [
@@ -1764,34 +1764,34 @@
               "w": 18
             },
             {
-              "diff": 85,
-              "gb": 6,
-              "id": "22",
-              "l": 10,
-              "name": "Portland Trail Blazers",
-              "pct": 0.6,
-              "rank": 6,
-              "w": 15
-            },
-            {
               "diff": 32,
               "gb": 6.5,
               "id": "6",
               "l": 10,
               "name": "Dallas Mavericks",
               "pct": 0.5833,
+              "rank": 6,
+              "w": 14
+            },
+            {
+              "diff": -10,
+              "gb": 6.5,
+              "id": "7",
+              "l": 10,
+              "name": "Denver Nuggets",
+              "pct": 0.5833,
               "rank": 7,
               "w": 14
             },
             {
-              "diff": -19,
-              "gb": 7,
-              "id": "7",
-              "l": 10,
-              "name": "Denver Nuggets",
-              "pct": 0.5652,
+              "diff": 76,
+              "gb": 6.5,
+              "id": "22",
+              "l": 11,
+              "name": "Portland Trail Blazers",
+              "pct": 0.5769,
               "rank": 8,
-              "w": 13
+              "w": 15
             },
             {
               "diff": 11,
@@ -1868,7 +1868,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "pl": {
       "groups": [
@@ -2139,7 +2139,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     },
     "sa": {
       "groups": [
@@ -2410,8 +2410,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-16T05:56:11+00:00"
+      "updated_at": "2026-12-16T17:13:17+00:00"
     }
   },
-  "updated_at": "2026-12-16T05:56:11+00:00"
+  "updated_at": "2026-12-16T17:13:17+00:00"
 }
