@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "drivers": {
       "items": [
@@ -279,14 +279,14 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     }
   },
-  "last_attempt": "2026-12-19T17:02:48+00:00",
+  "last_attempt": "2026-12-19T21:16:29+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "bl": {
       "matches": [
@@ -344,11 +344,11 @@
           "away": "Borussia Dortmund",
           "away_score": "0",
           "home": "RB Leipzig",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401884699",
           "start": "2026-12-19T17:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "VfB Stuttgart",
@@ -381,7 +381,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "ch": {
       "matches": [
@@ -506,7 +506,7 @@
           "status": "FT"
         }
       ],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "ll": {
       "matches": [
@@ -527,28 +527,28 @@
           "home_score": "0",
           "id": "401882757",
           "start": "2026-12-19T15:15Z",
-          "state": "in",
-          "status": "86'"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Villarreal",
-          "away_score": "0",
+          "away_score": "3",
           "home": "Osasuna",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401882760",
           "start": "2026-12-19T17:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Real Sociedad",
           "away_score": "0",
           "home": "Barcelona",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401882762",
           "start": "2026-12-19T20:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "50'"
         },
         {
           "away": "Málaga",
@@ -601,7 +601,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "nba": {
       "matches": [
@@ -866,7 +866,7 @@
           "status": "12/20 - 10:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "pl": {
       "matches": [
@@ -912,13 +912,13 @@
         },
         {
           "away": "Tottenham Hotspur",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Liverpool",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879200",
           "start": "2026-12-19T17:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Crystal Palace",
@@ -961,7 +961,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "sa": {
       "matches": [
@@ -997,23 +997,23 @@
         },
         {
           "away": "Como",
-          "away_score": "0",
+          "away_score": "1",
           "home": "AC Milan",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401875044",
           "start": "2026-12-19T17:00Z",
-          "state": "in",
-          "status": "2'"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Juventus",
-          "away_score": "0",
+          "away_score": "2",
           "home": "AS Roma",
           "home_score": "0",
           "id": "401874813",
           "start": "2026-12-19T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "72'"
         },
         {
           "away": "Bologna",
@@ -1066,7 +1066,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     }
   },
   "schema": 1,
@@ -1288,7 +1288,7 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "bl": {
       "groups": [
@@ -1309,13 +1309,13 @@
             },
             {
               "d": 3,
-              "ga": 11,
-              "gd": 12,
+              "ga": 13,
+              "gd": 10,
               "gf": 23,
               "id": "124",
-              "l": 1,
+              "l": 2,
               "name": "Borussia Dortmund",
-              "p": 13,
+              "p": 14,
               "pts": 30,
               "rank": 2,
               "w": 9
@@ -1349,15 +1349,15 @@
             {
               "d": 1,
               "ga": 23,
-              "gd": 13,
-              "gf": 36,
+              "gd": 15,
+              "gf": 38,
               "id": "11420",
               "l": 5,
               "name": "RB Leipzig",
-              "p": 13,
-              "pts": 22,
+              "p": 14,
+              "pts": 25,
               "rank": 5,
-              "w": 7
+              "w": 8
             },
             {
               "d": 3,
@@ -1533,7 +1533,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "ch": {
       "groups": [
@@ -1856,7 +1856,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "ll": {
       "groups": [
@@ -1928,6 +1928,19 @@
               "w": 8
             },
             {
+              "d": 3,
+              "ga": 21,
+              "gd": 8,
+              "gf": 29,
+              "id": "102",
+              "l": 6,
+              "name": "Villarreal",
+              "p": 17,
+              "pts": 27,
+              "rank": 6,
+              "w": 8
+            },
+            {
               "d": 1,
               "ga": 34,
               "gd": -6,
@@ -1937,7 +1950,7 @@
               "name": "Real Sociedad",
               "p": 17,
               "pts": 25,
-              "rank": 6,
+              "rank": 7,
               "w": 8
             },
             {
@@ -1950,21 +1963,21 @@
               "name": "Athletic Club",
               "p": 16,
               "pts": 24,
-              "rank": 7,
+              "rank": 8,
               "w": 6
             },
             {
-              "d": 3,
-              "ga": 20,
-              "gd": 6,
-              "gf": 26,
-              "id": "102",
+              "d": 6,
+              "ga": 17,
+              "gd": 2,
+              "gf": 19,
+              "id": "88",
               "l": 6,
-              "name": "Villarreal",
-              "p": 16,
-              "pts": 24,
-              "rank": 8,
-              "w": 7
+              "name": "Espanyol",
+              "p": 17,
+              "pts": 21,
+              "rank": 9,
+              "w": 5
             },
             {
               "d": 6,
@@ -1976,7 +1989,7 @@
               "name": "Alavés",
               "p": 16,
               "pts": 21,
-              "rank": 9,
+              "rank": 10,
               "w": 5
             },
             {
@@ -1989,7 +2002,7 @@
               "name": "Racing Santander",
               "p": 17,
               "pts": 21,
-              "rank": 10,
+              "rank": 11,
               "w": 6
             },
             {
@@ -2002,34 +2015,21 @@
               "name": "Deportivo",
               "p": 16,
               "pts": 19,
-              "rank": 11,
+              "rank": 12,
               "w": 4
             },
             {
               "d": 4,
-              "ga": 29,
-              "gd": -13,
-              "gf": 16,
-              "id": "97",
-              "l": 7,
-              "name": "Osasuna",
-              "p": 16,
-              "pts": 19,
-              "rank": 12,
-              "w": 5
-            },
-            {
-              "d": 6,
-              "ga": 17,
-              "gd": 0,
+              "ga": 32,
+              "gd": -15,
               "gf": 17,
-              "id": "88",
-              "l": 6,
-              "name": "Espanyol",
-              "p": 16,
-              "pts": 18,
+              "id": "97",
+              "l": 8,
+              "name": "Osasuna",
+              "p": 17,
+              "pts": 19,
               "rank": 13,
-              "w": 4
+              "w": 5
             },
             {
               "d": 3,
@@ -2046,13 +2046,13 @@
             },
             {
               "d": 5,
-              "ga": 23,
-              "gd": -8,
+              "ga": 25,
+              "gd": -10,
               "gf": 15,
               "id": "94",
-              "l": 7,
+              "l": 8,
               "name": "Valencia",
-              "p": 16,
+              "p": 17,
               "pts": 17,
               "rank": 15,
               "w": 4
@@ -2127,7 +2127,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "nba": {
       "groups": [
@@ -2443,7 +2443,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "pl": {
       "groups": [
@@ -2476,6 +2476,19 @@
               "w": 9
             },
             {
+              "d": 5,
+              "ga": 16,
+              "gd": 7,
+              "gf": 23,
+              "id": "364",
+              "l": 3,
+              "name": "Liverpool",
+              "p": 16,
+              "pts": 29,
+              "rank": 3,
+              "w": 8
+            },
+            {
               "d": 3,
               "ga": 11,
               "gd": 17,
@@ -2485,20 +2498,20 @@
               "name": "Brighton & Hove Albion",
               "p": 15,
               "pts": 27,
-              "rank": 3,
+              "rank": 4,
               "w": 8
             },
             {
-              "d": 5,
-              "ga": 15,
-              "gd": 6,
-              "gf": 21,
-              "id": "364",
+              "d": 6,
+              "ga": 12,
+              "gd": 10,
+              "gf": 22,
+              "id": "357",
               "l": 3,
-              "name": "Liverpool",
-              "p": 15,
-              "pts": 26,
-              "rank": 4,
+              "name": "Leeds United",
+              "p": 16,
+              "pts": 27,
+              "rank": 5,
               "w": 7
             },
             {
@@ -2511,7 +2524,7 @@
               "name": "Brentford",
               "p": 16,
               "pts": 25,
-              "rank": 5,
+              "rank": 6,
               "w": 6
             },
             {
@@ -2524,21 +2537,8 @@
               "name": "Newcastle United",
               "p": 16,
               "pts": 25,
-              "rank": 6,
-              "w": 7
-            },
-            {
-              "d": 6,
-              "ga": 12,
-              "gd": 7,
-              "gf": 19,
-              "id": "357",
-              "l": 3,
-              "name": "Leeds United",
-              "p": 15,
-              "pts": 24,
               "rank": 7,
-              "w": 6
+              "w": 7
             },
             {
               "d": 6,
@@ -2594,13 +2594,13 @@
             },
             {
               "d": 5,
-              "ga": 15,
-              "gd": 1,
-              "gf": 16,
+              "ga": 17,
+              "gd": 0,
+              "gf": 17,
               "id": "367",
-              "l": 5,
+              "l": 6,
               "name": "Tottenham Hotspur",
-              "p": 15,
+              "p": 16,
               "pts": 20,
               "rank": 12,
               "w": 5
@@ -2646,13 +2646,13 @@
             },
             {
               "d": 7,
-              "ga": 20,
-              "gd": -5,
+              "ga": 23,
+              "gd": -8,
               "gf": 15,
               "id": "370",
-              "l": 6,
+              "l": 7,
               "name": "Fulham",
-              "p": 15,
+              "p": 16,
               "pts": 13,
               "rank": 16,
               "w": 2
@@ -2714,7 +2714,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     },
     "sa": {
       "groups": [
@@ -2747,15 +2747,15 @@
               "w": 11
             },
             {
-              "d": 4,
-              "ga": 15,
+              "d": 5,
+              "ga": 16,
               "gd": 16,
-              "gf": 31,
+              "gf": 32,
               "id": "103",
               "l": 1,
               "name": "AC Milan",
-              "p": 15,
-              "pts": 34,
+              "p": 16,
+              "pts": 35,
               "rank": 3,
               "w": 10
             },
@@ -2773,15 +2773,15 @@
               "w": 10
             },
             {
-              "d": 2,
-              "ga": 13,
+              "d": 3,
+              "ga": 14,
               "gd": 12,
-              "gf": 25,
+              "gf": 26,
               "id": "2572",
               "l": 3,
               "name": "Como",
-              "p": 15,
-              "pts": 32,
+              "p": 16,
+              "pts": 33,
               "rank": 5,
               "w": 10
             },
@@ -2985,8 +2985,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-19T17:02:48+00:00"
+      "updated_at": "2026-12-19T21:16:29+00:00"
     }
   },
-  "updated_at": "2026-12-19T17:02:48+00:00"
+  "updated_at": "2026-12-19T21:16:29+00:00"
 }
