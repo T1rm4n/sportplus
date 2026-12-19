@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "drivers": {
       "items": [
@@ -279,14 +279,14 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     }
   },
-  "last_attempt": "2026-12-19T12:03:33+00:00",
+  "last_attempt": "2026-12-19T17:02:48+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "bl": {
       "matches": [
@@ -302,43 +302,43 @@
         },
         {
           "away": "Hamburg SV",
-          "away_score": "0",
+          "away_score": "1",
           "home": "SV Elversberg",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401884692",
           "start": "2026-12-19T14:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "FC Cologne",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Mainz",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401884695",
           "start": "2026-12-19T14:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "SC Paderborn 07",
-          "away_score": "0",
+          "away_score": "2",
           "home": "FC Augsburg",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401884696",
           "start": "2026-12-19T14:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Eintracht Frankfurt",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Bayer Leverkusen",
-          "home_score": "0",
+          "home_score": "4",
           "id": "401884698",
           "start": "2026-12-19T14:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Borussia Dortmund",
@@ -381,7 +381,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "ch": {
       "matches": [
@@ -397,116 +397,116 @@
         },
         {
           "away": "Bolton Wanderers",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Watford",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401880079",
           "start": "2026-12-19T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Preston North End",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Swansea City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880080",
           "start": "2026-12-19T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Charlton Athletic",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Millwall",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880083",
           "start": "2026-12-19T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Cardiff City",
-          "away_score": "0",
+          "away_score": "4",
           "home": "Bristol City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880087",
           "start": "2026-12-19T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "West Ham United",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Birmingham City",
           "home_score": "0",
           "id": "401880088",
           "start": "2026-12-19T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Queens Park Rangers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Wrexham",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401880077",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Blackburn Rovers",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Southampton",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401880081",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Wolverhampton Wanderers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Norwich City",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401880082",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Portsmouth",
           "away_score": "0",
           "home": "Middlesbrough",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880084",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Lincoln City",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Derby County",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880085",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Stoke City",
-          "away_score": "0",
+          "away_score": "3",
           "home": "Burnley",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401880086",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         }
       ],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "ll": {
       "matches": [
@@ -514,21 +514,21 @@
           "away": "Racing Santander",
           "away_score": "0",
           "home": "Sevilla",
-          "home_score": "0",
+          "home_score": "4",
           "id": "401882758",
           "start": "2026-12-19T13:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Espanyol",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Valencia",
           "home_score": "0",
           "id": "401882757",
           "start": "2026-12-19T15:15Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "86'"
         },
         {
           "away": "Villarreal",
@@ -601,7 +601,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "nba": {
       "matches": [
@@ -866,49 +866,49 @@
           "status": "12/20 - 10:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "pl": {
       "matches": [
         {
           "away": "Newcastle United",
-          "away_score": "0",
+          "away_score": "4",
           "home": "Brentford",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879203",
           "start": "2026-12-19T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Coventry City",
-          "away_score": "0",
+          "away_score": "1",
           "home": "AFC Bournemouth",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401878740",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Hull City",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Manchester City",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879199",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Fulham",
           "away_score": "0",
           "home": "Leeds United",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401879201",
           "start": "2026-12-19T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Tottenham Hotspur",
@@ -961,7 +961,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "sa": {
       "matches": [
@@ -987,13 +987,13 @@
         },
         {
           "away": "Parma",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Sassuolo",
-          "home_score": "0",
+          "home_score": "4",
           "id": "401874973",
           "start": "2026-12-19T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Como",
@@ -1002,8 +1002,8 @@
           "home_score": "0",
           "id": "401875044",
           "start": "2026-12-19T17:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "2'"
         },
         {
           "away": "Juventus",
@@ -1066,7 +1066,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     }
   },
   "schema": 1,
@@ -1288,12 +1288,25 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "bl": {
       "groups": [
         {
           "items": [
+            {
+              "d": 1,
+              "ga": 20,
+              "gd": 16,
+              "gf": 36,
+              "id": "131",
+              "l": 3,
+              "name": "Bayer Leverkusen",
+              "p": 14,
+              "pts": 31,
+              "rank": 1,
+              "w": 10
+            },
             {
               "d": 3,
               "ga": 11,
@@ -1304,7 +1317,7 @@
               "name": "Borussia Dortmund",
               "p": 13,
               "pts": 30,
-              "rank": 1,
+              "rank": 2,
               "w": 9
             },
             {
@@ -1317,21 +1330,8 @@
               "name": "Bayern Munich",
               "p": 14,
               "pts": 29,
-              "rank": 2,
-              "w": 8
-            },
-            {
-              "d": 1,
-              "ga": 19,
-              "gd": 13,
-              "gf": 32,
-              "id": "131",
-              "l": 3,
-              "name": "Bayer Leverkusen",
-              "p": 13,
-              "pts": 28,
               "rank": 3,
-              "w": 9
+              "w": 8
             },
             {
               "d": 3,
@@ -1360,16 +1360,42 @@
               "w": 7
             },
             {
-              "d": 5,
-              "ga": 25,
-              "gd": -3,
-              "gf": 22,
-              "id": "125",
-              "l": 3,
-              "name": "Eintracht Frankfurt",
-              "p": 13,
-              "pts": 20,
+              "d": 3,
+              "ga": 27,
+              "gd": 7,
+              "gf": 34,
+              "id": "3841",
+              "l": 5,
+              "name": "FC Augsburg",
+              "p": 14,
+              "pts": 21,
               "rank": 6,
+              "w": 6
+            },
+            {
+              "d": 2,
+              "ga": 28,
+              "gd": -1,
+              "gf": 27,
+              "id": "10388",
+              "l": 6,
+              "name": "SV Elversberg",
+              "p": 14,
+              "pts": 20,
+              "rank": 7,
+              "w": 6
+            },
+            {
+              "d": 5,
+              "ga": 29,
+              "gd": -6,
+              "gf": 23,
+              "id": "125",
+              "l": 4,
+              "name": "Eintracht Frankfurt",
+              "p": 14,
+              "pts": 20,
+              "rank": 8,
               "w": 5
             },
             {
@@ -1382,34 +1408,21 @@
               "name": "Werder Bremen",
               "p": 14,
               "pts": 19,
-              "rank": 7,
-              "w": 5
-            },
-            {
-              "d": 1,
-              "ga": 27,
-              "gd": -1,
-              "gf": 26,
-              "id": "10388",
-              "l": 6,
-              "name": "SV Elversberg",
-              "p": 13,
-              "pts": 19,
-              "rank": 8,
-              "w": 6
-            },
-            {
-              "d": 3,
-              "ga": 25,
-              "gd": 6,
-              "gf": 31,
-              "id": "3841",
-              "l": 5,
-              "name": "FC Augsburg",
-              "p": 13,
-              "pts": 18,
               "rank": 9,
               "w": 5
+            },
+            {
+              "d": 5,
+              "ga": 20,
+              "gd": 2,
+              "gf": 22,
+              "id": "122",
+              "l": 5,
+              "name": "FC Cologne",
+              "p": 14,
+              "pts": 17,
+              "rank": 10,
+              "w": 4
             },
             {
               "d": 2,
@@ -1421,33 +1434,33 @@
               "name": "VfB Stuttgart",
               "p": 13,
               "pts": 17,
-              "rank": 10,
+              "rank": 11,
               "w": 5
             },
             {
-              "d": 4,
-              "ga": 18,
-              "gd": 2,
-              "gf": 20,
-              "id": "122",
-              "l": 5,
-              "name": "FC Cologne",
-              "p": 13,
-              "pts": 16,
-              "rank": 11,
-              "w": 4
-            },
-            {
-              "d": 1,
-              "ga": 28,
+              "d": 2,
+              "ga": 30,
               "gd": -3,
-              "gf": 25,
+              "gf": 27,
               "id": "2950",
               "l": 7,
               "name": "Mainz",
-              "p": 13,
-              "pts": 16,
+              "p": 14,
+              "pts": 17,
               "rank": 12,
+              "w": 5
+            },
+            {
+              "d": 2,
+              "ga": 29,
+              "gd": -15,
+              "gf": 14,
+              "id": "127",
+              "l": 7,
+              "name": "Hamburg SV",
+              "p": 14,
+              "pts": 17,
+              "rank": 13,
               "w": 5
             },
             {
@@ -1460,31 +1473,18 @@
               "name": "TSG Hoffenheim",
               "p": 13,
               "pts": 16,
-              "rank": 13,
-              "w": 5
-            },
-            {
-              "d": 1,
-              "ga": 28,
-              "gd": -15,
-              "gf": 13,
-              "id": "127",
-              "l": 7,
-              "name": "Hamburg SV",
-              "p": 13,
-              "pts": 16,
               "rank": 14,
               "w": 5
             },
             {
               "d": 4,
-              "ga": 21,
-              "gd": -4,
-              "gf": 17,
+              "ga": 24,
+              "gd": -5,
+              "gf": 19,
               "id": "3307",
-              "l": 6,
+              "l": 7,
               "name": "SC Paderborn 07",
-              "p": 13,
+              "p": 14,
               "pts": 13,
               "rank": 15,
               "w": 3
@@ -1533,7 +1533,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "ch": {
       "groups": [
@@ -1542,25 +1542,25 @@
             {
               "d": 6,
               "ga": 24,
-              "gd": 16,
-              "gf": 40,
+              "gd": 17,
+              "gf": 41,
               "id": "369",
               "l": 3,
               "name": "Middlesbrough",
-              "p": 21,
-              "pts": 42,
+              "p": 22,
+              "pts": 45,
               "rank": 1,
-              "w": 12
+              "w": 13
             },
             {
               "d": 6,
-              "ga": 21,
-              "gd": 16,
-              "gf": 37,
+              "ga": 24,
+              "gd": 14,
+              "gf": 38,
               "id": "380",
-              "l": 3,
+              "l": 4,
               "name": "Wolverhampton Wanderers",
-              "p": 21,
+              "p": 22,
               "pts": 42,
               "rank": 2,
               "w": 12
@@ -1579,56 +1579,82 @@
               "w": 12
             },
             {
-              "d": 2,
-              "ga": 22,
+              "d": 3,
+              "ga": 25,
               "gd": 7,
-              "gf": 29,
+              "gf": 32,
               "id": "336",
               "l": 6,
               "name": "Stoke City",
-              "p": 21,
-              "pts": 41,
+              "p": 22,
+              "pts": 42,
               "rank": 4,
               "w": 13
             },
             {
               "d": 6,
-              "ga": 24,
-              "gd": 13,
+              "ga": 26,
+              "gd": 11,
               "gf": 37,
               "id": "392",
-              "l": 5,
+              "l": 6,
               "name": "Birmingham City",
-              "p": 21,
+              "p": 22,
               "pts": 36,
               "rank": 5,
               "w": 10
             },
             {
-              "d": 4,
-              "ga": 27,
-              "gd": 7,
-              "gf": 34,
-              "id": "318",
-              "l": 7,
-              "name": "Swansea City",
-              "p": 21,
-              "pts": 34,
-              "rank": 6,
-              "w": 10
-            },
-            {
               "d": 6,
-              "ga": 25,
-              "gd": 12,
-              "gf": 37,
+              "ga": 27,
+              "gd": 13,
+              "gf": 40,
               "id": "376",
               "l": 5,
               "name": "Southampton",
-              "p": 21,
-              "pts": 32,
+              "p": 22,
+              "pts": 35,
+              "rank": 6,
+              "w": 11
+            },
+            {
+              "d": 5,
+              "ga": 28,
+              "gd": 7,
+              "gf": 35,
+              "id": "318",
+              "l": 7,
+              "name": "Swansea City",
+              "p": 22,
+              "pts": 35,
               "rank": 7,
               "w": 10
+            },
+            {
+              "d": 7,
+              "ga": 28,
+              "gd": 16,
+              "gf": 44,
+              "id": "371",
+              "l": 6,
+              "name": "West Ham United",
+              "p": 22,
+              "pts": 34,
+              "rank": 8,
+              "w": 9
+            },
+            {
+              "d": 5,
+              "ga": 33,
+              "gd": 11,
+              "gf": 44,
+              "id": "381",
+              "l": 8,
+              "name": "Norwich City",
+              "p": 22,
+              "pts": 32,
+              "rank": 9,
+              "w": 9
             },
             {
               "d": 8,
@@ -1640,214 +1666,188 @@
               "name": "Sheffield United",
               "p": 22,
               "pts": 32,
-              "rank": 8,
+              "rank": 10,
+              "w": 8
+            },
+            {
+              "d": 8,
+              "ga": 26,
+              "gd": 5,
+              "gf": 31,
+              "id": "334",
+              "l": 6,
+              "name": "Queens Park Rangers",
+              "p": 22,
+              "pts": 32,
+              "rank": 11,
               "w": 8
             },
             {
               "d": 8,
               "ga": 24,
-              "gd": 6,
-              "gf": 30,
-              "id": "334",
-              "l": 5,
-              "name": "Queens Park Rangers",
-              "p": 21,
-              "pts": 32,
-              "rank": 9,
-              "w": 8
-            },
-            {
-              "d": 7,
-              "ga": 28,
-              "gd": 14,
-              "gf": 42,
-              "id": "371",
+              "gd": 2,
+              "gf": 26,
+              "id": "352",
               "l": 6,
-              "name": "West Ham United",
-              "p": 21,
-              "pts": 31,
-              "rank": 10,
-              "w": 8
-            },
-            {
-              "d": 3,
-              "ga": 37,
-              "gd": -5,
-              "gf": 32,
-              "id": "358",
-              "l": 9,
-              "name": "Bolton Wanderers",
-              "p": 21,
-              "pts": 30,
-              "rank": 11,
-              "w": 9
-            },
-            {
-              "d": 5,
-              "ga": 32,
-              "gd": 9,
-              "gf": 41,
-              "id": "381",
-              "l": 8,
-              "name": "Norwich City",
-              "p": 21,
-              "pts": 29,
+              "name": "Wrexham",
+              "p": 22,
+              "pts": 32,
               "rank": 12,
               "w": 8
             },
             {
-              "d": 8,
-              "ga": 23,
-              "gd": 1,
-              "gf": 24,
-              "id": "352",
-              "l": 6,
-              "name": "Wrexham",
-              "p": 21,
-              "pts": 29,
+              "d": 3,
+              "ga": 40,
+              "gd": -6,
+              "gf": 34,
+              "id": "358",
+              "l": 10,
+              "name": "Bolton Wanderers",
+              "p": 22,
+              "pts": 30,
               "rank": 13,
-              "w": 7
+              "w": 9
             },
             {
               "d": 5,
-              "ga": 23,
-              "gd": 0,
+              "ga": 24,
+              "gd": -1,
               "gf": 23,
               "id": "385",
-              "l": 8,
+              "l": 9,
               "name": "Portsmouth",
-              "p": 21,
+              "p": 22,
               "pts": 29,
               "rank": 14,
               "w": 8
             },
             {
               "d": 5,
-              "ga": 31,
-              "gd": -2,
-              "gf": 29,
+              "ga": 34,
+              "gd": -3,
+              "gf": 31,
               "id": "365",
-              "l": 8,
+              "l": 9,
               "name": "Blackburn Rovers",
-              "p": 21,
+              "p": 22,
               "pts": 29,
               "rank": 15,
               "w": 8
             },
             {
               "d": 7,
-              "ga": 40,
-              "gd": -4,
-              "gf": 36,
+              "ga": 41,
+              "gd": -1,
+              "gf": 40,
               "id": "347",
               "l": 8,
               "name": "Cardiff City",
-              "p": 21,
-              "pts": 25,
+              "p": 22,
+              "pts": 28,
               "rank": 16,
-              "w": 6
+              "w": 7
             },
             {
-              "d": 6,
-              "ga": 30,
+              "d": 7,
+              "ga": 31,
               "gd": -9,
-              "gf": 21,
+              "gf": 22,
               "id": "372",
               "l": 9,
               "name": "Charlton Athletic",
-              "p": 21,
-              "pts": 24,
+              "p": 22,
+              "pts": 25,
               "rank": 17,
               "w": 6
             },
             {
-              "d": 5,
-              "ga": 35,
+              "d": 6,
+              "ga": 36,
               "gd": -6,
-              "gf": 29,
+              "gf": 30,
               "id": "391",
               "l": 10,
               "name": "Millwall",
-              "p": 21,
-              "pts": 23,
+              "p": 22,
+              "pts": 24,
               "rank": 18,
               "w": 6
             },
             {
-              "d": 5,
-              "ga": 36,
+              "d": 6,
+              "ga": 37,
               "gd": -15,
-              "gf": 21,
+              "gf": 22,
               "id": "314",
               "l": 11,
               "name": "Lincoln City",
-              "p": 21,
-              "pts": 20,
+              "p": 22,
+              "pts": 21,
               "rank": 19,
               "w": 5
             },
             {
-              "d": 4,
-              "ga": 37,
-              "gd": -18,
-              "gf": 19,
-              "id": "333",
+              "d": 5,
+              "ga": 38,
+              "gd": -16,
+              "gf": 22,
+              "id": "395",
               "l": 12,
-              "name": "Bristol City",
-              "p": 21,
-              "pts": 19,
+              "name": "Watford",
+              "p": 22,
+              "pts": 20,
               "rank": 20,
               "w": 5
             },
             {
-              "d": 6,
-              "ga": 36,
+              "d": 7,
+              "ga": 37,
               "gd": -17,
-              "gf": 19,
+              "gf": 20,
               "id": "374",
               "l": 11,
               "name": "Derby County",
-              "p": 21,
-              "pts": 18,
+              "p": 22,
+              "pts": 19,
               "rank": 21,
               "w": 4
             },
             {
-              "d": 5,
-              "ga": 36,
-              "gd": -17,
-              "gf": 19,
-              "id": "395",
-              "l": 12,
-              "name": "Watford",
-              "p": 21,
-              "pts": 17,
+              "d": 4,
+              "ga": 41,
+              "gd": -21,
+              "gf": 20,
+              "id": "333",
+              "l": 13,
+              "name": "Bristol City",
+              "p": 22,
+              "pts": 19,
               "rank": 22,
-              "w": 4
+              "w": 5
             },
             {
-              "d": 10,
-              "ga": 40,
+              "d": 11,
+              "ga": 43,
               "gd": -13,
-              "gf": 27,
+              "gf": 30,
               "id": "379",
               "l": 9,
               "name": "Burnley",
-              "p": 21,
-              "pts": 16,
+              "p": 22,
+              "pts": 17,
               "rank": 23,
               "w": 2
             },
             {
-              "d": 5,
-              "ga": 37,
+              "d": 6,
+              "ga": 38,
               "gd": -16,
-              "gf": 21,
+              "gf": 22,
               "id": "394",
               "l": 13,
               "name": "Preston North End",
-              "p": 21,
-              "pts": 14,
+              "p": 22,
+              "pts": 15,
               "rank": 24,
               "w": 3
             }
@@ -1856,7 +1856,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "ll": {
       "groups": [
@@ -1917,15 +1917,15 @@
             {
               "d": 5,
               "ga": 23,
-              "gd": 5,
-              "gf": 28,
+              "gd": 9,
+              "gf": 32,
               "id": "243",
               "l": 4,
               "name": "Sevilla",
-              "p": 16,
-              "pts": 26,
+              "p": 17,
+              "pts": 29,
               "rank": 5,
-              "w": 7
+              "w": 8
             },
             {
               "d": 1,
@@ -1981,13 +1981,13 @@
             },
             {
               "d": 3,
-              "ga": 36,
-              "gd": -11,
+              "ga": 40,
+              "gd": -15,
               "gf": 25,
               "id": "87",
-              "l": 7,
+              "l": 8,
               "name": "Racing Santander",
-              "p": 16,
+              "p": 17,
               "pts": 21,
               "rank": 10,
               "w": 6
@@ -2127,7 +2127,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "nba": {
       "groups": [
@@ -2443,7 +2443,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "pl": {
       "groups": [
@@ -2464,16 +2464,16 @@
             },
             {
               "d": 4,
-              "ga": 20,
-              "gd": 10,
-              "gf": 30,
+              "ga": 21,
+              "gd": 11,
+              "gf": 32,
               "id": "382",
               "l": 3,
               "name": "Manchester City",
-              "p": 15,
-              "pts": 28,
+              "p": 16,
+              "pts": 31,
               "rank": 2,
-              "w": 8
+              "w": 9
             },
             {
               "d": 3,
@@ -2503,29 +2503,29 @@
             },
             {
               "d": 7,
-              "ga": 13,
-              "gd": 15,
-              "gf": 28,
+              "ga": 17,
+              "gd": 12,
+              "gf": 29,
               "id": "337",
-              "l": 2,
+              "l": 3,
               "name": "Brentford",
-              "p": 15,
+              "p": 16,
               "pts": 25,
               "rank": 5,
               "w": 6
             },
             {
-              "d": 6,
-              "ga": 14,
-              "gd": 7,
-              "gf": 21,
-              "id": "306",
-              "l": 3,
-              "name": "Hull City",
-              "p": 15,
-              "pts": 24,
+              "d": 4,
+              "ga": 21,
+              "gd": 4,
+              "gf": 25,
+              "id": "361",
+              "l": 5,
+              "name": "Newcastle United",
+              "p": 16,
+              "pts": 25,
               "rank": 6,
-              "w": 6
+              "w": 7
             },
             {
               "d": 6,
@@ -2541,6 +2541,19 @@
               "w": 6
             },
             {
+              "d": 6,
+              "ga": 16,
+              "gd": 6,
+              "gf": 22,
+              "id": "306",
+              "l": 4,
+              "name": "Hull City",
+              "p": 16,
+              "pts": 24,
+              "rank": 8,
+              "w": 6
+            },
+            {
               "d": 2,
               "ga": 27,
               "gd": 3,
@@ -2550,8 +2563,21 @@
               "name": "Chelsea",
               "p": 15,
               "pts": 23,
-              "rank": 8,
+              "rank": 9,
               "w": 7
+            },
+            {
+              "d": 5,
+              "ga": 22,
+              "gd": 0,
+              "gf": 22,
+              "id": "349",
+              "l": 5,
+              "name": "AFC Bournemouth",
+              "p": 16,
+              "pts": 23,
+              "rank": 10,
+              "w": 6
             },
             {
               "d": 7,
@@ -2563,34 +2589,8 @@
               "name": "Aston Villa",
               "p": 15,
               "pts": 22,
-              "rank": 9,
-              "w": 5
-            },
-            {
-              "d": 4,
-              "ga": 20,
-              "gd": 1,
-              "gf": 21,
-              "id": "361",
-              "l": 5,
-              "name": "Newcastle United",
-              "p": 15,
-              "pts": 22,
-              "rank": 10,
-              "w": 6
-            },
-            {
-              "d": 4,
-              "ga": 21,
-              "gd": 0,
-              "gf": 21,
-              "id": "349",
-              "l": 5,
-              "name": "AFC Bournemouth",
-              "p": 15,
-              "pts": 22,
               "rank": 11,
-              "w": 6
+              "w": 5
             },
             {
               "d": 5,
@@ -2619,6 +2619,19 @@
               "w": 4
             },
             {
+              "d": 1,
+              "ga": 34,
+              "gd": -17,
+              "gf": 17,
+              "id": "388",
+              "l": 10,
+              "name": "Coventry City",
+              "p": 16,
+              "pts": 16,
+              "rank": 14,
+              "w": 5
+            },
+            {
               "d": 6,
               "ga": 20,
               "gd": -5,
@@ -2628,21 +2641,8 @@
               "name": "Nottingham Forest",
               "p": 15,
               "pts": 15,
-              "rank": 14,
-              "w": 3
-            },
-            {
-              "d": 0,
-              "ga": 33,
-              "gd": -17,
-              "gf": 16,
-              "id": "388",
-              "l": 10,
-              "name": "Coventry City",
-              "p": 15,
-              "pts": 15,
               "rank": 15,
-              "w": 5
+              "w": 3
             },
             {
               "d": 7,
@@ -2714,7 +2714,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     },
     "sa": {
       "groups": [
@@ -2903,6 +2903,19 @@
               "w": 5
             },
             {
+              "d": 3,
+              "ga": 34,
+              "gd": -12,
+              "gf": 22,
+              "id": "3997",
+              "l": 9,
+              "name": "Sassuolo",
+              "p": 16,
+              "pts": 15,
+              "rank": 15,
+              "w": 4
+            },
+            {
               "d": 1,
               "ga": 33,
               "gd": -18,
@@ -2912,7 +2925,7 @@
               "name": "Lecce",
               "p": 16,
               "pts": 13,
-              "rank": 15,
+              "rank": 16,
               "w": 4
             },
             {
@@ -2925,33 +2938,7 @@
               "name": "Fiorentina",
               "p": 15,
               "pts": 12,
-              "rank": 16,
-              "w": 3
-            },
-            {
-              "d": 3,
-              "ga": 33,
-              "gd": -15,
-              "gf": 18,
-              "id": "3997",
-              "l": 9,
-              "name": "Sassuolo",
-              "p": 15,
-              "pts": 12,
               "rank": 17,
-              "w": 3
-            },
-            {
-              "d": 2,
-              "ga": 26,
-              "gd": -15,
-              "gf": 11,
-              "id": "115",
-              "l": 10,
-              "name": "Parma",
-              "p": 15,
-              "pts": 11,
-              "rank": 18,
               "w": 3
             },
             {
@@ -2963,6 +2950,19 @@
               "l": 10,
               "name": "Venezia",
               "p": 15,
+              "pts": 11,
+              "rank": 18,
+              "w": 3
+            },
+            {
+              "d": 2,
+              "ga": 30,
+              "gd": -18,
+              "gf": 12,
+              "id": "115",
+              "l": 11,
+              "name": "Parma",
+              "p": 16,
               "pts": 11,
               "rank": 19,
               "w": 3
@@ -2985,8 +2985,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-19T12:03:33+00:00"
+      "updated_at": "2026-12-19T17:02:48+00:00"
     }
   },
-  "updated_at": "2026-12-19T12:03:33+00:00"
+  "updated_at": "2026-12-19T17:02:48+00:00"
 }
