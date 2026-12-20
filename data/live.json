@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "drivers": {
       "items": [
@@ -279,14 +279,14 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     }
   },
-  "last_attempt": "2026-12-20T08:09:07+00:00",
+  "last_attempt": "2026-12-20T14:32:08+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "bl": {
       "matches": [
@@ -347,8 +347,8 @@
           "home_score": "0",
           "id": "401884697",
           "start": "2026-12-20T14:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "2'"
         },
         {
           "away": "TSG Hoffenheim",
@@ -371,7 +371,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "ch": {
       "matches": [
@@ -486,7 +486,7 @@
           "status": "FT"
         }
       ],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "ll": {
       "matches": [
@@ -532,13 +532,13 @@
         },
         {
           "away": "Málaga",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Rayo Vallecano",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401882759",
           "start": "2026-12-20T13:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "72'"
         },
         {
           "away": "Atlético Madrid",
@@ -591,7 +591,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "nba": {
       "matches": [
@@ -836,7 +836,7 @@
           "status": "12/21 - 10:30 PM EST"
         }
       ],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "pl": {
       "matches": [
@@ -892,13 +892,13 @@
         },
         {
           "away": "Crystal Palace",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Sunderland",
           "home_score": "0",
           "id": "401878738",
           "start": "2026-12-20T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "32'"
         },
         {
           "away": "Ipswich Town",
@@ -907,8 +907,8 @@
           "home_score": "0",
           "id": "401878739",
           "start": "2026-12-20T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "32'"
         },
         {
           "away": "Everton",
@@ -917,8 +917,8 @@
           "home_score": "0",
           "id": "401879198",
           "start": "2026-12-20T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "32'"
         },
         {
           "away": "Manchester United",
@@ -941,7 +941,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "sa": {
       "matches": [
@@ -977,13 +977,13 @@
         },
         {
           "away": "Bologna",
-          "away_score": "0",
+          "away_score": "3",
           "home": "Fiorentina",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401874836",
           "start": "2026-12-20T11:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Cagliari",
@@ -992,18 +992,18 @@
           "home_score": "0",
           "id": "401874785",
           "start": "2026-12-20T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "31'"
         },
         {
           "away": "Monza",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Venezia",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401875118",
           "start": "2026-12-20T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "31'"
         },
         {
           "away": "Udinese",
@@ -1026,7 +1026,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     }
   },
   "schema": 1,
@@ -1248,7 +1248,7 @@
         }
       ],
       "season": "2026 Swedish Allsvenskan",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "bl": {
       "groups": [
@@ -1493,7 +1493,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "ch": {
       "groups": [
@@ -1816,7 +1816,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "ll": {
       "groups": [
@@ -2087,7 +2087,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "nba": {
       "groups": [
@@ -2403,7 +2403,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "pl": {
       "groups": [
@@ -2674,7 +2674,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     },
     "sa": {
       "groups": [
@@ -2773,16 +2773,16 @@
             },
             {
               "d": 4,
-              "ga": 17,
-              "gd": 2,
-              "gf": 19,
+              "ga": 18,
+              "gd": 4,
+              "gf": 22,
               "id": "107",
               "l": 5,
               "name": "Bologna",
-              "p": 15,
-              "pts": 22,
+              "p": 16,
+              "pts": 25,
               "rank": 8,
-              "w": 6
+              "w": 7
             },
             {
               "d": 4,
@@ -2890,13 +2890,13 @@
             },
             {
               "d": 3,
-              "ga": 31,
-              "gd": -11,
-              "gf": 20,
+              "ga": 34,
+              "gd": -13,
+              "gf": 21,
               "id": "109",
-              "l": 9,
+              "l": 10,
               "name": "Fiorentina",
-              "p": 15,
+              "p": 16,
               "pts": 12,
               "rank": 17,
               "w": 3
@@ -2945,8 +2945,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-20T08:09:07+00:00"
+      "updated_at": "2026-12-20T14:32:08+00:00"
     }
   },
-  "updated_at": "2026-12-20T08:09:07+00:00"
+  "updated_at": "2026-12-20T14:32:08+00:00"
 }
