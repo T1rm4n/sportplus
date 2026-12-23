@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "drivers": {
       "items": [
@@ -279,58 +279,58 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     }
   },
-  "last_attempt": "2026-12-23T02:18:36+00:00",
+  "last_attempt": "2026-12-23T11:28:02+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "ch": {
       "matches": [],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "ll": {
       "matches": [],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "nba": {
       "matches": [
         {
           "away": "Toronto Raptors",
-          "away_score": "87",
+          "away_score": "102",
           "home": "Washington Wizards",
-          "home_score": "89",
+          "home_score": "109",
           "id": "401910169",
           "start": "2026-12-23T00:00Z",
-          "state": "in",
-          "status": "7:18 - 4th"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Detroit Pistons",
-          "away_score": "69",
+          "away_score": "127",
           "home": "Oklahoma City Thunder",
-          "home_score": "60",
+          "home_score": "117",
           "id": "401910170",
           "start": "2026-12-23T01:00Z",
-          "state": "in",
-          "status": "Halftime"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Dallas Mavericks",
-          "away_score": "0",
+          "away_score": "128",
           "home": "Golden State Warriors",
-          "home_score": "0",
+          "home_score": "118",
           "id": "401910171",
           "start": "2026-12-23T03:30Z",
-          "state": "pre",
-          "status": "12/22 - 10:30 PM EST"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Detroit Pistons",
@@ -483,15 +483,15 @@
           "status": "12/23 - 10:30 PM EST"
         }
       ],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "pl": {
       "matches": [],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "sa": {
       "matches": [],
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     }
   },
   "schema": 1,
@@ -713,7 +713,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "bl": {
       "groups": [
@@ -958,7 +958,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "ch": {
       "groups": [
@@ -1281,7 +1281,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "ll": {
       "groups": [
@@ -1552,7 +1552,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "nba": {
       "groups": [
@@ -1599,14 +1599,14 @@
               "w": 17
             },
             {
-              "diff": 105,
-              "gb": 4.5,
+              "diff": 115,
+              "gb": 4,
               "id": "8",
               "l": 12,
               "name": "Detroit Pistons",
-              "pct": 0.5714,
+              "pct": 0.5862,
               "rank": 5,
-              "w": 16
+              "w": 17
             },
             {
               "diff": 25,
@@ -1639,12 +1639,12 @@
               "w": 13
             },
             {
-              "diff": 11,
-              "gb": 8.5,
+              "diff": 4,
+              "gb": 9,
               "id": "28",
-              "l": 16,
+              "l": 17,
               "name": "Toronto Raptors",
-              "pct": 0.4286,
+              "pct": 0.4138,
               "rank": 9,
               "w": 12
             },
@@ -1679,22 +1679,22 @@
               "w": 11
             },
             {
+              "diff": -178,
+              "gb": 10.5,
+              "id": "27",
+              "l": 19,
+              "name": "Washington Wizards",
+              "pct": 0.3667,
+              "rank": 13,
+              "w": 11
+            },
+            {
               "diff": -127,
               "gb": 10.5,
               "id": "30",
               "l": 18,
               "name": "Charlotte Hornets",
               "pct": 0.3571,
-              "rank": 13,
-              "w": 10
-            },
-            {
-              "diff": -185,
-              "gb": 11,
-              "id": "27",
-              "l": 19,
-              "name": "Washington Wizards",
-              "pct": 0.3448,
               "rank": 14,
               "w": 10
             },
@@ -1764,14 +1764,14 @@
               "w": 20
             },
             {
-              "diff": 56,
-              "gb": 7,
+              "diff": 66,
+              "gb": 6.5,
               "id": "6",
               "l": 11,
               "name": "Dallas Mavericks",
-              "pct": 0.5926,
+              "pct": 0.6071,
               "rank": 6,
-              "w": 16
+              "w": 17
             },
             {
               "diff": 78,
@@ -1794,22 +1794,22 @@
               "w": 15
             },
             {
-              "diff": 72,
-              "gb": 8.5,
+              "diff": 62,
+              "gb": 9,
               "id": "25",
-              "l": 13,
+              "l": 14,
               "name": "Oklahoma City Thunder",
-              "pct": 0.5357,
+              "pct": 0.5172,
               "rank": 9,
               "w": 15
             },
             {
-              "diff": 0,
-              "gb": 8.5,
+              "diff": -10,
+              "gb": 9,
               "id": "9",
-              "l": 13,
+              "l": 14,
               "name": "Golden State Warriors",
-              "pct": 0.5357,
+              "pct": 0.5172,
               "rank": 10,
               "w": 15
             },
@@ -1868,7 +1868,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "pl": {
       "groups": [
@@ -2139,7 +2139,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     },
     "sa": {
       "groups": [
@@ -2410,8 +2410,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-23T02:18:36+00:00"
+      "updated_at": "2026-12-23T11:28:02+00:00"
     }
   },
-  "updated_at": "2026-12-23T02:18:36+00:00"
+  "updated_at": "2026-12-23T11:28:02+00:00"
 }
