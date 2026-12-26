@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "drivers": {
       "items": [
@@ -279,18 +279,18 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     }
   },
-  "last_attempt": "2026-12-26T05:51:40+00:00",
+  "last_attempt": "2026-12-26T13:00:07+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "ch": {
       "matches": [
@@ -298,11 +298,11 @@
           "away": "Middlesbrough",
           "away_score": "0",
           "home": "Sheffield United",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879681",
           "start": "2026-12-26T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "30'"
         },
         {
           "away": "Burnley",
@@ -311,8 +311,8 @@
           "home_score": "0",
           "id": "401880075",
           "start": "2026-12-26T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "30'"
         },
         {
           "away": "Swansea City",
@@ -415,11 +415,11 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "ll": {
       "matches": [],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "nba": {
       "matches": [
@@ -465,13 +465,13 @@
         },
         {
           "away": "Denver Nuggets",
-          "away_score": "103",
+          "away_score": "116",
           "home": "Golden State Warriors",
-          "home_score": "92",
+          "home_score": "108",
           "id": "401909101",
           "start": "2026-12-26T03:30Z",
-          "state": "in",
-          "status": "6:50 - 4th"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Portland Trail Blazers",
@@ -674,7 +674,7 @@
           "status": "12/27 - 9:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "pl": {
       "matches": [
@@ -682,11 +682,11 @@
           "away": "Leeds United",
           "away_score": "0",
           "home": "Aston Villa",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401878737",
           "start": "2026-12-26T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "29'"
         },
         {
           "away": "AFC Bournemouth",
@@ -779,11 +779,11 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "sa": {
       "matches": [],
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     }
   },
   "schema": 1,
@@ -1005,7 +1005,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "bl": {
       "groups": [
@@ -1250,7 +1250,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "ch": {
       "groups": [
@@ -1573,7 +1573,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "ll": {
       "groups": [
@@ -1844,7 +1844,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "nba": {
       "groups": [
@@ -2066,14 +2066,14 @@
               "w": 18
             },
             {
-              "diff": 35,
-              "gb": 8.5,
+              "diff": 43,
+              "gb": 8,
               "id": "7",
               "l": 12,
               "name": "Denver Nuggets",
-              "pct": 0.5714,
+              "pct": 0.5862,
               "rank": 7,
-              "w": 16
+              "w": 17
             },
             {
               "diff": 75,
@@ -2096,22 +2096,22 @@
               "w": 17
             },
             {
-              "diff": -15,
-              "gb": 10.5,
-              "id": "9",
-              "l": 15,
-              "name": "Golden State Warriors",
-              "pct": 0.5,
-              "rank": 10,
-              "w": 15
-            },
-            {
               "diff": -47,
               "gb": 10.5,
               "id": "21",
               "l": 15,
               "name": "Phoenix Suns",
               "pct": 0.5,
+              "rank": 10,
+              "w": 15
+            },
+            {
+              "diff": -23,
+              "gb": 11,
+              "id": "9",
+              "l": 16,
+              "name": "Golden State Warriors",
+              "pct": 0.4839,
               "rank": 11,
               "w": 15
             },
@@ -2160,7 +2160,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "pl": {
       "groups": [
@@ -2431,7 +2431,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     },
     "sa": {
       "groups": [
@@ -2702,8 +2702,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-26T05:51:40+00:00"
+      "updated_at": "2026-12-26T13:00:07+00:00"
     }
   },
-  "updated_at": "2026-12-26T05:51:40+00:00"
+  "updated_at": "2026-12-26T13:00:07+00:00"
 }
