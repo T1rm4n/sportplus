@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "drivers": {
       "items": [
@@ -279,18 +279,18 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     }
   },
-  "last_attempt": "2026-12-27T13:14:33+00:00",
+  "last_attempt": "2026-12-27T18:52:04+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "ch": {
       "matches": [
@@ -415,11 +415,11 @@
           "status": "FT"
         }
       ],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "ll": {
       "matches": [],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "nba": {
       "matches": [
@@ -664,7 +664,7 @@
           "status": "12/28 - 10:30 PM EST"
         }
       ],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "pl": {
       "matches": [
@@ -740,23 +740,23 @@
         },
         {
           "away": "Chelsea",
-          "away_score": "0",
+          "away_score": "3",
           "home": "Coventry City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401878736",
           "start": "2026-12-27T14:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Nottingham Forest",
           "away_score": "0",
           "home": "Manchester United",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879195",
           "start": "2026-12-27T16:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Arsenal",
@@ -769,11 +769,11 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "sa": {
       "matches": [],
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     }
   },
   "schema": 1,
@@ -995,7 +995,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "bl": {
       "groups": [
@@ -1240,7 +1240,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "ch": {
       "groups": [
@@ -1563,7 +1563,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "ll": {
       "groups": [
@@ -1834,7 +1834,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "nba": {
       "groups": [
@@ -2150,7 +2150,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "pl": {
       "groups": [
@@ -2248,6 +2248,19 @@
               "w": 6
             },
             {
+              "d": 2,
+              "ga": 30,
+              "gd": 3,
+              "gf": 33,
+              "id": "363",
+              "l": 7,
+              "name": "Chelsea",
+              "p": 17,
+              "pts": 26,
+              "rank": 8,
+              "w": 8
+            },
+            {
               "d": 7,
               "ga": 17,
               "gd": 6,
@@ -2257,7 +2270,7 @@
               "name": "Hull City",
               "p": 17,
               "pts": 25,
-              "rank": 8,
+              "rank": 9,
               "w": 6
             },
             {
@@ -2270,19 +2283,6 @@
               "name": "Newcastle United",
               "p": 17,
               "pts": 25,
-              "rank": 9,
-              "w": 7
-            },
-            {
-              "d": 2,
-              "ga": 29,
-              "gd": 1,
-              "gf": 30,
-              "id": "363",
-              "l": 7,
-              "name": "Chelsea",
-              "p": 16,
-              "pts": 23,
               "rank": 10,
               "w": 7
             },
@@ -2314,13 +2314,13 @@
             },
             {
               "d": 6,
-              "ga": 21,
-              "gd": -4,
+              "ga": 23,
+              "gd": -6,
               "gf": 17,
               "id": "393",
-              "l": 6,
+              "l": 7,
               "name": "Nottingham Forest",
-              "p": 16,
+              "p": 17,
               "pts": 18,
               "rank": 13,
               "w": 4
@@ -2353,16 +2353,29 @@
             },
             {
               "d": 1,
-              "ga": 34,
-              "gd": -17,
-              "gf": 17,
+              "ga": 37,
+              "gd": -19,
+              "gf": 18,
               "id": "388",
-              "l": 10,
+              "l": 11,
               "name": "Coventry City",
-              "p": 16,
+              "p": 17,
               "pts": 16,
               "rank": 16,
               "w": 5
+            },
+            {
+              "d": 5,
+              "ga": 35,
+              "gd": -12,
+              "gf": 23,
+              "id": "360",
+              "l": 9,
+              "name": "Manchester United",
+              "p": 17,
+              "pts": 14,
+              "rank": 17,
+              "w": 3
             },
             {
               "d": 7,
@@ -2374,7 +2387,7 @@
               "name": "Fulham",
               "p": 17,
               "pts": 13,
-              "rank": 17,
+              "rank": 18,
               "w": 2
             },
             {
@@ -2387,7 +2400,7 @@
               "name": "Ipswich Town",
               "p": 17,
               "pts": 13,
-              "rank": 18,
+              "rank": 19,
               "w": 3
             },
             {
@@ -2400,28 +2413,15 @@
               "name": "Crystal Palace",
               "p": 16,
               "pts": 12,
-              "rank": 19,
-              "w": 3
-            },
-            {
-              "d": 5,
-              "ga": 35,
-              "gd": -14,
-              "gf": 21,
-              "id": "360",
-              "l": 9,
-              "name": "Manchester United",
-              "p": 16,
-              "pts": 11,
               "rank": 20,
-              "w": 2
+              "w": 3
             }
           ],
           "name": "2026-27 English Premier League"
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     },
     "sa": {
       "groups": [
@@ -2692,8 +2692,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-27T13:14:33+00:00"
+      "updated_at": "2026-12-27T18:52:04+00:00"
     }
   },
-  "updated_at": "2026-12-27T13:14:33+00:00"
+  "updated_at": "2026-12-27T18:52:04+00:00"
 }
