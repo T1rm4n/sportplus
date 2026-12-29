@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "drivers": {
       "items": [
@@ -279,40 +279,40 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     }
   },
-  "last_attempt": "2026-12-29T12:31:57+00:00",
+  "last_attempt": "2026-12-29T21:12:10+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "ch": {
       "matches": [
         {
           "away": "Blackburn Rovers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Wrexham",
           "home_score": "0",
           "id": "401879666",
           "start": "2026-12-29T18:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Preston North End",
-          "away_score": "0",
+          "away_score": "5",
           "home": "West Bromwich Albion",
           "home_score": "0",
           "id": "401879667",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "69'"
         },
         {
           "away": "Wolverhampton Wanderers",
@@ -321,88 +321,88 @@
           "home_score": "0",
           "id": "401879668",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "68'"
         },
         {
           "away": "Queens Park Rangers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Swansea City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879669",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "67'"
         },
         {
           "away": "Charlton Athletic",
           "away_score": "0",
           "home": "Norwich City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879671",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "69'"
         },
         {
           "away": "Portsmouth",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Millwall",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879672",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "66'"
         },
         {
           "away": "Bolton Wanderers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Middlesbrough",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401879673",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "71'"
         },
         {
           "away": "Sheffield United",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Derby County",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879674",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "67'"
         },
         {
           "away": "Lincoln City",
           "away_score": "0",
           "home": "Burnley",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879675",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "68'"
         },
         {
           "away": "Stoke City",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Bristol City",
           "home_score": "0",
           "id": "401879676",
           "start": "2026-12-29T19:45Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "65'"
         },
         {
           "away": "Cardiff City",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Birmingham City",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879677",
           "start": "2026-12-29T20:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "52'"
         },
         {
           "away": "West Ham United",
@@ -411,15 +411,15 @@
           "home_score": "0",
           "id": "401879670",
           "start": "2026-12-29T20:15Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "HT"
         }
       ],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "ll": {
       "matches": [],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "nba": {
       "matches": [
@@ -614,29 +614,29 @@
           "status": "12/30 - 10:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "pl": {
       "matches": [
         {
           "away": "Brighton & Hove Albion",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Tottenham Hotspur",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879186",
           "start": "2026-12-29T19:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "86'"
         },
         {
           "away": "Leeds United",
-          "away_score": "0",
+          "away_score": "4",
           "home": "Hull City",
           "home_score": "0",
           "id": "401879190",
           "start": "2026-12-29T19:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "82'"
         },
         {
           "away": "Manchester City",
@@ -645,8 +645,8 @@
           "home_score": "0",
           "id": "401879192",
           "start": "2026-12-29T20:15Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "HT"
         },
         {
           "away": "Brentford",
@@ -719,11 +719,11 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "sa": {
       "matches": [],
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     }
   },
   "schema": 1,
@@ -945,7 +945,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "bl": {
       "groups": [
@@ -1190,7 +1190,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "ch": {
       "groups": [
@@ -1315,13 +1315,13 @@
             },
             {
               "d": 8,
-              "ga": 25,
-              "gd": 3,
+              "ga": 26,
+              "gd": 2,
               "gf": 28,
               "id": "352",
-              "l": 6,
+              "l": 7,
               "name": "Wrexham",
-              "p": 23,
+              "p": 24,
               "pts": 35,
               "rank": 10,
               "w": 9
@@ -1366,6 +1366,19 @@
               "w": 10
             },
             {
+              "d": 5,
+              "ga": 36,
+              "gd": -4,
+              "gf": 32,
+              "id": "365",
+              "l": 10,
+              "name": "Blackburn Rovers",
+              "p": 24,
+              "pts": 32,
+              "rank": 14,
+              "w": 9
+            },
+            {
               "d": 6,
               "ga": 28,
               "gd": -1,
@@ -1375,19 +1388,6 @@
               "name": "Portsmouth",
               "p": 23,
               "pts": 30,
-              "rank": 14,
-              "w": 8
-            },
-            {
-              "d": 5,
-              "ga": 36,
-              "gd": -5,
-              "gf": 31,
-              "id": "365",
-              "l": 10,
-              "name": "Blackburn Rovers",
-              "p": 23,
-              "pts": 29,
               "rank": 15,
               "w": 8
             },
@@ -1513,7 +1513,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "ll": {
       "groups": [
@@ -1784,7 +1784,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "nba": {
       "groups": [
@@ -2100,7 +2100,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "pl": {
       "groups": [
@@ -2371,7 +2371,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     },
     "sa": {
       "groups": [
@@ -2642,8 +2642,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-29T12:31:57+00:00"
+      "updated_at": "2026-12-29T21:12:10+00:00"
     }
   },
-  "updated_at": "2026-12-29T12:31:57+00:00"
+  "updated_at": "2026-12-29T21:12:10+00:00"
 }
