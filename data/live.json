@@ -72,7 +72,7 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "drivers": {
       "items": [
@@ -279,18 +279,18 @@
       ],
       "round": "23",
       "season": "2026",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     }
   },
-  "last_attempt": "2026-12-29T02:57:04+00:00",
+  "last_attempt": "2026-12-29T12:31:57+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "ch": {
       "matches": [
@@ -415,53 +415,53 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "ll": {
       "matches": [],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "nba": {
       "matches": [
         {
           "away": "New Orleans Pelicans",
-          "away_score": "89",
+          "away_score": "95",
           "home": "Toronto Raptors",
           "home_score": "108",
           "id": "401910207",
           "start": "2026-12-29T00:30Z",
-          "state": "in",
-          "status": "1:36 - 4th"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Cleveland Cavaliers",
-          "away_score": "83",
+          "away_score": "120",
           "home": "Boston Celtics",
-          "home_score": "80",
+          "home_score": "134",
           "id": "401910208",
           "start": "2026-12-29T01:00Z",
-          "state": "in",
-          "status": "3:51 - 3rd"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Golden State Warriors",
-          "away_score": "38",
+          "away_score": "107",
           "home": "Phoenix Suns",
-          "home_score": "45",
+          "home_score": "110",
           "id": "401910209",
           "start": "2026-12-29T02:00Z",
-          "state": "in",
-          "status": "4:31 - 2nd"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Minnesota Timberwolves",
-          "away_score": "0",
+          "away_score": "113",
           "home": "Denver Nuggets",
-          "home_score": "0",
+          "home_score": "101",
           "id": "401910210",
           "start": "2026-12-29T03:30Z",
-          "state": "pre",
-          "status": "12/28 - 10:30 PM EST"
+          "state": "post",
+          "status": "Final"
         },
         {
           "away": "Chicago Bulls",
@@ -614,7 +614,7 @@
           "status": "12/30 - 10:00 PM EST"
         }
       ],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "pl": {
       "matches": [
@@ -719,11 +719,11 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "sa": {
       "matches": [],
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     }
   },
   "schema": 1,
@@ -945,7 +945,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "bl": {
       "groups": [
@@ -1190,7 +1190,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "ch": {
       "groups": [
@@ -1513,7 +1513,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "ll": {
       "groups": [
@@ -1784,25 +1784,25 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "nba": {
       "groups": [
         {
           "items": [
             {
-              "diff": 319,
+              "diff": 333,
               "gb": 0,
               "id": "2",
               "l": 8,
               "name": "Boston Celtics",
-              "pct": 0.7419,
+              "pct": 0.75,
               "rank": 1,
-              "w": 23
+              "w": 24
             },
             {
               "diff": -39,
-              "gb": 2.5,
+              "gb": 3,
               "id": "20",
               "l": 11,
               "name": "Philadelphia 76ers",
@@ -1812,7 +1812,7 @@
             },
             {
               "diff": 0,
-              "gb": 3.5,
+              "gb": 4,
               "id": "14",
               "l": 12,
               "name": "Miami Heat",
@@ -1822,7 +1822,7 @@
             },
             {
               "diff": 104,
-              "gb": 4.5,
+              "gb": 5,
               "id": "8",
               "l": 13,
               "name": "Detroit Pistons",
@@ -1832,7 +1832,7 @@
             },
             {
               "diff": 41,
-              "gb": 5,
+              "gb": 5.5,
               "id": "1",
               "l": 13,
               "name": "Atlanta Hawks",
@@ -1842,7 +1842,7 @@
             },
             {
               "diff": 41,
-              "gb": 6,
+              "gb": 6.5,
               "id": "19",
               "l": 14,
               "name": "Orlando Magic",
@@ -1852,7 +1852,7 @@
             },
             {
               "diff": 65,
-              "gb": 7.5,
+              "gb": 8,
               "id": "18",
               "l": 16,
               "name": "New York Knicks",
@@ -1861,18 +1861,18 @@
               "w": 16
             },
             {
-              "diff": -28,
-              "gb": 8.5,
+              "diff": -42,
+              "gb": 9.5,
               "id": "5",
-              "l": 17,
+              "l": 18,
               "name": "Cleveland Cavaliers",
-              "pct": 0.4688,
+              "pct": 0.4545,
               "rank": 8,
               "w": 15
             },
             {
               "diff": 13,
-              "gb": 9.5,
+              "gb": 10,
               "id": "11",
               "l": 18,
               "name": "Indiana Pacers",
@@ -1882,7 +1882,7 @@
             },
             {
               "diff": -99,
-              "gb": 10,
+              "gb": 10.5,
               "id": "4",
               "l": 18,
               "name": "Chicago Bulls",
@@ -1892,7 +1892,7 @@
             },
             {
               "diff": -102,
-              "gb": 10,
+              "gb": 10.5,
               "id": "30",
               "l": 18,
               "name": "Charlotte Hornets",
@@ -1901,18 +1901,18 @@
               "w": 13
             },
             {
-              "diff": -43,
+              "diff": -30,
               "gb": 11,
               "id": "28",
               "l": 19,
               "name": "Toronto Raptors",
-              "pct": 0.3871,
+              "pct": 0.4062,
               "rank": 12,
-              "w": 12
+              "w": 13
             },
             {
               "diff": -136,
-              "gb": 11.5,
+              "gb": 12,
               "id": "17",
               "l": 20,
               "name": "Brooklyn Nets",
@@ -1922,7 +1922,7 @@
             },
             {
               "diff": -200,
-              "gb": 12,
+              "gb": 12.5,
               "id": "27",
               "l": 21,
               "name": "Washington Wizards",
@@ -1932,7 +1932,7 @@
             },
             {
               "diff": -363,
-              "gb": 19,
+              "gb": 19.5,
               "id": "15",
               "l": 28,
               "name": "Milwaukee Bucks",
@@ -1976,24 +1976,24 @@
               "w": 22
             },
             {
+              "diff": 224,
+              "gb": 6,
+              "id": "16",
+              "l": 12,
+              "name": "Minnesota Timberwolves",
+              "pct": 0.6471,
+              "rank": 4,
+              "w": 22
+            },
+            {
               "diff": 226,
               "gb": 6,
               "id": "29",
               "l": 12,
               "name": "Memphis Grizzlies",
               "pct": 0.6471,
-              "rank": 4,
-              "w": 22
-            },
-            {
-              "diff": 212,
-              "gb": 6.5,
-              "id": "16",
-              "l": 12,
-              "name": "Minnesota Timberwolves",
-              "pct": 0.6364,
               "rank": 5,
-              "w": 21
+              "w": 22
             },
             {
               "diff": 80,
@@ -2006,12 +2006,12 @@
               "w": 19
             },
             {
-              "diff": 66,
-              "gb": 8,
+              "diff": 54,
+              "gb": 8.5,
               "id": "7",
-              "l": 12,
+              "l": 13,
               "name": "Denver Nuggets",
-              "pct": 0.6,
+              "pct": 0.5806,
               "rank": 7,
               "w": 18
             },
@@ -2036,24 +2036,24 @@
               "w": 17
             },
             {
-              "diff": -22,
+              "diff": -52,
               "gb": 11,
-              "id": "9",
+              "id": "21",
               "l": 16,
-              "name": "Golden State Warriors",
+              "name": "Phoenix Suns",
               "pct": 0.5,
               "rank": 10,
               "w": 16
             },
             {
-              "diff": -55,
+              "diff": -25,
               "gb": 11.5,
-              "id": "21",
-              "l": 16,
-              "name": "Phoenix Suns",
-              "pct": 0.4839,
+              "id": "9",
+              "l": 17,
+              "name": "Golden State Warriors",
+              "pct": 0.4848,
               "rank": 11,
-              "w": 15
+              "w": 16
             },
             {
               "diff": -184,
@@ -2066,12 +2066,12 @@
               "w": 9
             },
             {
-              "diff": -204,
-              "gb": 19.5,
+              "diff": -217,
+              "gb": 20,
               "id": "3",
-              "l": 25,
+              "l": 26,
               "name": "New Orleans Pelicans",
-              "pct": 0.2424,
+              "pct": 0.2353,
               "rank": 13,
               "w": 8
             },
@@ -2100,7 +2100,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "pl": {
       "groups": [
@@ -2371,7 +2371,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     },
     "sa": {
       "groups": [
@@ -2642,8 +2642,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2026-12-29T02:57:04+00:00"
+      "updated_at": "2026-12-29T12:31:57+00:00"
     }
   },
-  "updated_at": "2026-12-29T02:57:04+00:00"
+  "updated_at": "2026-12-29T12:31:57+00:00"
 }
