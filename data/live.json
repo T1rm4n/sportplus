@@ -285,15 +285,15 @@
       "updated_at": "2026-12-31T23:36:15+00:00"
     }
   },
-  "last_attempt": "2027-01-01T06:52:34+00:00",
+  "last_attempt": "2027-01-01T16:41:05+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "ch": {
       "matches": [
@@ -301,111 +301,111 @@
           "away": "Wolverhampton Wanderers",
           "away_score": "0",
           "home": "Millwall",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879660",
           "start": "2027-01-01T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Charlton Athletic",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Swansea City",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401879657",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "80'"
         },
         {
           "away": "Cardiff City",
           "away_score": "0",
           "home": "Southampton",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401879658",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "84'"
         },
         {
           "away": "Lincoln City",
           "away_score": "0",
           "home": "Norwich City",
-          "home_score": "0",
+          "home_score": "3",
           "id": "401879659",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "84'"
         },
         {
           "away": "Preston North End",
           "away_score": "0",
           "home": "Middlesbrough",
-          "home_score": "0",
+          "home_score": "7",
           "id": "401879661",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "83'"
         },
         {
           "away": "Blackburn Rovers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Derby County",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879662",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "77'"
         },
         {
           "away": "West Ham United",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Bristol City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879664",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "84'"
         },
         {
           "away": "Portsmouth",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Birmingham City",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401879665",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "78'"
         },
         {
           "away": "Queens Park Rangers",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Watford",
           "home_score": "0",
           "id": "401880562",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "80'"
         },
         {
           "away": "Stoke City",
           "away_score": "0",
           "home": "West Bromwich Albion",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880563",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "83'"
         },
         {
           "away": "Bolton Wanderers",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Wrexham",
-          "home_score": "0",
+          "home_score": "1",
           "id": "401880564",
           "start": "2027-01-01T15:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "79'"
         },
         {
           "away": "Sheffield United",
@@ -418,7 +418,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "ll": {
       "matches": [
@@ -463,7 +463,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "nba": {
       "matches": [
@@ -718,7 +718,7 @@
           "status": "1/2 - 10:00 PM EST"
         }
       ],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "pl": {
       "matches": [
@@ -803,7 +803,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "sa": {
       "matches": [
@@ -858,7 +858,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     }
   },
   "schema": 1,
@@ -1080,7 +1080,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "bl": {
       "groups": [
@@ -1325,7 +1325,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "ch": {
       "groups": [
@@ -1359,13 +1359,13 @@
             },
             {
               "d": 8,
-              "ga": 26,
-              "gd": 14,
+              "ga": 28,
+              "gd": 12,
               "gf": 40,
               "id": "380",
-              "l": 4,
+              "l": 5,
               "name": "Wolverhampton Wanderers",
-              "p": 24,
+              "p": 25,
               "pts": 44,
               "rank": 3,
               "w": 12
@@ -1488,6 +1488,19 @@
               "w": 8
             },
             {
+              "d": 6,
+              "ga": 38,
+              "gd": -1,
+              "gf": 37,
+              "id": "391",
+              "l": 10,
+              "name": "Millwall",
+              "p": 25,
+              "pts": 33,
+              "rank": 13,
+              "w": 9
+            },
+            {
               "d": 3,
               "ga": 44,
               "gd": -6,
@@ -1497,7 +1510,7 @@
               "name": "Bolton Wanderers",
               "p": 24,
               "pts": 33,
-              "rank": 13,
+              "rank": 14,
               "w": 10
             },
             {
@@ -1510,7 +1523,7 @@
               "name": "Blackburn Rovers",
               "p": 24,
               "pts": 32,
-              "rank": 14,
+              "rank": 15,
               "w": 9
             },
             {
@@ -1523,19 +1536,6 @@
               "name": "Cardiff City",
               "p": 24,
               "pts": 31,
-              "rank": 15,
-              "w": 8
-            },
-            {
-              "d": 6,
-              "ga": 38,
-              "gd": -3,
-              "gf": 35,
-              "id": "391",
-              "l": 10,
-              "name": "Millwall",
-              "p": 24,
-              "pts": 30,
               "rank": 16,
               "w": 8
             },
@@ -1648,7 +1648,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "ll": {
       "groups": [
@@ -1919,7 +1919,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "nba": {
       "groups": [
@@ -2235,7 +2235,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "pl": {
       "groups": [
@@ -2506,7 +2506,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     },
     "sa": {
       "groups": [
@@ -2777,8 +2777,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2027-01-01T06:52:34+00:00"
+      "updated_at": "2027-01-01T16:41:05+00:00"
     }
   },
-  "updated_at": "2027-01-01T06:52:34+00:00"
+  "updated_at": "2027-01-01T16:41:05+00:00"
 }
