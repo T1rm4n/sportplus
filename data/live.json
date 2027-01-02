@@ -285,15 +285,15 @@
       "updated_at": "2026-12-31T23:36:15+00:00"
     }
   },
-  "last_attempt": "2027-01-02T06:10:09+00:00",
+  "last_attempt": "2027-01-02T13:41:58+00:00",
   "leagues": {
     "all": {
       "matches": [],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "bl": {
       "matches": [],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "ch": {
       "matches": [
@@ -418,19 +418,19 @@
           "status": "FT"
         }
       ],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "ll": {
       "matches": [
         {
           "away": "Atlético Madrid",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Rayo Vallecano",
           "home_score": "0",
           "id": "401882750",
           "start": "2027-01-02T13:00Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "42'"
         },
         {
           "away": "Valencia",
@@ -513,7 +513,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "nba": {
       "matches": [
@@ -758,7 +758,7 @@
           "status": "1/3 - 8:00 PM EST"
         }
       ],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "pl": {
       "matches": [
@@ -774,13 +774,13 @@
         },
         {
           "away": "Manchester United",
-          "away_score": "0",
+          "away_score": "2",
           "home": "Brighton & Hove Albion",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401878728",
           "start": "2027-01-02T12:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "in",
+          "status": "54'"
         },
         {
           "away": "Hull City",
@@ -863,19 +863,19 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "sa": {
       "matches": [
         {
           "away": "Genoa",
-          "away_score": "0",
+          "away_score": "1",
           "home": "Cagliari",
-          "home_score": "0",
+          "home_score": "2",
           "id": "401875057",
           "start": "2027-01-02T11:30Z",
-          "state": "pre",
-          "status": "Scheduled"
+          "state": "post",
+          "status": "FT"
         },
         {
           "away": "Lazio",
@@ -968,7 +968,7 @@
           "status": "Scheduled"
         }
       ],
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     }
   },
   "schema": 1,
@@ -1190,7 +1190,7 @@
         }
       ],
       "season": "2027 Swedish Allsvenskan",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "bl": {
       "groups": [
@@ -1435,7 +1435,7 @@
         }
       ],
       "season": "2026-27 German Bundesliga",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "ch": {
       "groups": [
@@ -1758,7 +1758,7 @@
         }
       ],
       "season": "2026-27 English League Championship",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "ll": {
       "groups": [
@@ -2029,7 +2029,7 @@
         }
       ],
       "season": "2026-27 Spanish LALIGA",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "nba": {
       "groups": [
@@ -2345,7 +2345,7 @@
         }
       ],
       "season": "2026-27",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "pl": {
       "groups": [
@@ -2616,7 +2616,7 @@
         }
       ],
       "season": "2026-27 English Premier League",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     },
     "sa": {
       "groups": [
@@ -2753,6 +2753,19 @@
               "w": 5
             },
             {
+              "d": 2,
+              "ga": 23,
+              "gd": -10,
+              "gf": 13,
+              "id": "2925",
+              "l": 9,
+              "name": "Cagliari",
+              "p": 17,
+              "pts": 20,
+              "rank": 11,
+              "w": 6
+            },
+            {
               "d": 4,
               "ga": 25,
               "gd": -3,
@@ -2762,7 +2775,7 @@
               "name": "Torino",
               "p": 16,
               "pts": 19,
-              "rank": 11,
+              "rank": 12,
               "w": 5
             },
             {
@@ -2775,31 +2788,18 @@
               "name": "Monza",
               "p": 16,
               "pts": 19,
-              "rank": 12,
+              "rank": 13,
               "w": 6
             },
             {
               "d": 2,
-              "ga": 22,
-              "gd": -11,
-              "gf": 11,
-              "id": "2925",
-              "l": 9,
-              "name": "Cagliari",
-              "p": 16,
-              "pts": 17,
-              "rank": 13,
-              "w": 5
-            },
-            {
-              "d": 2,
-              "ga": 27,
-              "gd": -12,
-              "gf": 15,
+              "ga": 29,
+              "gd": -13,
+              "gf": 16,
               "id": "3263",
-              "l": 9,
+              "l": 10,
               "name": "Genoa",
-              "p": 16,
+              "p": 17,
               "pts": 17,
               "rank": 14,
               "w": 5
@@ -2887,8 +2887,8 @@
         }
       ],
       "season": "2026-27 Italian Serie A",
-      "updated_at": "2027-01-02T06:10:09+00:00"
+      "updated_at": "2027-01-02T13:41:58+00:00"
     }
   },
-  "updated_at": "2027-01-02T06:10:09+00:00"
+  "updated_at": "2027-01-02T13:41:58+00:00"
 }
